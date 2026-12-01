@@ -1,0 +1,153 @@
+{
+  "cachekey": {
+    "fit_sha": "c571842d2bab2e90d70a4a35d251dee84cbb8094b5c8de13ce3f31c1b867c4a5",
+    "solver_sha": "8ac5d684420f75102ff0eaa9432fac6b4a1ebf46f62acaa9e9a187f04238014a",
+    "runner_sha": "10e1249232e63476b7dcca07a191947d091c22a0cac40471337b79947c216ac2",
+    "pilot": true,
+    "holds": [
+      0
+    ],
+    "replicas": [
+      0
+    ]
+  },
+  "records": [
+    {
+      "fallback": false,
+      "reason": "",
+      "gn_steps": 2,
+      "accepted_steps": 2,
+      "objectives": [
+        9979.499220752215,
+        9343.128663333877,
+        9343.128611270431
+      ],
+      "iteration_audits": [
+        {
+          "algebraic_discrete_residual": 7.537319473421844e-09,
+          "max_newton": 3,
+          "scaled_gy_condition_samples": [
+            69.53354033177851,
+            69.3645799599687,
+            69.41630348704973
+          ],
+          "scaled_gy_smin": 0.023052732655444684
+        },
+        {
+          "algebraic_discrete_residual": 6.32456387695407e-09,
+          "max_newton": 3,
+          "scaled_gy_condition_samples": [
+            69.53354033177851,
+            69.3617497688252,
+            69.41930856228349
+          ],
+          "scaled_gy_smin": 0.023052732655444684
+        },
+        {
+          "algebraic_discrete_residual": 6.310042271681637e-09,
+          "max_newton": 3,
+          "scaled_gy_condition_samples": [
+            69.53354033177851,
+            69.3616928685764,
+            69.41932458464824
+          ],
+          "scaled_gy_smin": 0.023052732655444684
+        }
+      ],
+      "algebraic_discrete_residual": 6.310042271681637e-09,
+      "max_newton": 3,
+      "scaled_gy_condition_samples": [
+        69.53354033177851,
+        69.3616928685764,
+        69.41932458464824
+      ],
+      "scaled_gy_smin": 0.023052732655444684,
+      "local_edf": 33.91143109354225,
+      "local_noise_rms": 0.0004248737322169214,
+      "coefficient_norm": 1.4497947979060908,
+      "grid": 118,
+      "event": 0,
+      "fold": 0,
+      "source": 1,
+      "replica": 0,
+      "hold": -1
+    },
+    {
+      "fallback": false,
+      "reason": "",
+      "gn_steps": 2,
+      "accepted_steps": 2,
+      "objectives": [
+        9673.236457276991,
+        9057.072298723831,
+        9057.072248259508
+      ],
+      "iteration_audits": [
+        {
+          "algebraic_discrete_residual": 8.613240962476731e-09,
+          "max_newton": 3,
+          "scaled_gy_condition_samples": [
+            69.53354033177851,
+            69.36469002840502,
+            69.4158493220817
+          ],
+          "scaled_gy_smin": 0.023052732655444684
+        },
+        {
+          "algebraic_discrete_residual": 7.348908022050682e-09,
+          "max_newton": 3,
+          "scaled_gy_condition_samples": [
+            69.53354033177851,
+            69.36184628184348,
+            69.41884234848145
+          ],
+          "scaled_gy_smin": 0.023052732655444684
+        },
+        {
+          "algebraic_discrete_residual": 7.330901842170224e-09,
+          "max_newton": 3,
+          "scaled_gy_condition_samples": [
+            69.53354033177851,
+            69.36178910139861,
+            69.41885844248237
+          ],
+          "scaled_gy_smin": 0.023052732655444684
+        }
+      ],
+      "algebraic_discrete_residual": 7.330901842170224e-09,
+      "max_newton": 3,
+      "scaled_gy_condition_samples": [
+        69.53354033177851,
+        69.36178910139861,
+        69.41885844248237
+      ],
+      "scaled_gy_smin": 0.023052732655444684,
+      "local_edf": 33.91138885483675,
+      "local_noise_rms": 0.0004249188508346048,
+      "coefficient_norm": 1.448885479061885,
+      "grid": 118,
+      "event": 0,
+      "fold": 0,
+      "source": 1,
+      "replica": 0,
+      "hold": 64
+    }
+  ],
+  "loo": [
+    {
+      "event": 0,
+      "hold": 64,
+      "replica": 0,
+      "C04": [
+        8.625880961734465e-06,
+        9.56707403895889e-05,
+        8.797924369379612e-05
+      ],
+      "BB_PMU": [
+        8.642088463308284e-06,
+        9.568728848251134e-05,
+        8.798067119511675e-05
+      ]
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "grid": 14,
+  "network_power_jacobian_sign_error": 1.281083683579709e-09,
+  "linear_replay_max_error": 9.853229343548264e-16,
+  "linear_jacobian_max_error": 1.2212453270876722e-14,
+  "zero_output_max": 0.0,
+  "tangent_max_error": 1.2212453270876722e-14,
+  "nonlinear_sensitivity_relative_error": 4.624564553277366e-08,
+  "common_phase_power_error": 7.438494264988549e-15,
+  "trajectory_seconds": 1.6897879000171088,
+  "solver_audit": {
+    "algebraic_discrete_residual": 1.2037609366615766e-08,
+    "max_newton": 3,
+    "scaled_gy_condition_samples": [
+      67.93390002662352,
+      67.98641244296014,
+      68.00830357516931
+    ],
+    "scaled_gy_smin": 0.022846373651198616
+  }
+}

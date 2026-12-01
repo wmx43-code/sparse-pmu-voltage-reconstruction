@@ -1,0 +1,10 @@
+{
+  "freeze_sha256": "a80f4901807d5cb87dbb41b2a111d812741f0875e37509e8d394aa93a4eb3164",
+  "script_sha256": "6d7569e6e6c3d042ae0b0a4f9b513fc7441b4c2c1f9838f80a11297762985647",
+  "purpose": "descriptive report and C04 paired statistics only; no selector/model edits",
+  "inputs": {
+    "ac_scored_14.csv": "007c574e13e2d6f4784334e3289e62f50a4776a81d75b298ddd34a2403a6a7a0",
+    "ac_scored_39.csv": "3402348e85a5d2cd7109ce7449569cfe51ab8a392010d6c6a9433ad9857718e6",
+    "ac_scored_118.csv": "f277ef566a7349a5bb2ad512349f943d30d7ebabbb6a0f0589f7da40db89ca69"
+  }
+}

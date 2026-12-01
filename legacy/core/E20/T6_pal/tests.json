@@ -1,0 +1,81 @@
+{
+  "public_cases": [
+    {
+      "grid": 14,
+      "op": 0,
+      "port_count": 5,
+      "nullity": 10,
+      "steady_kcl": 7.160723346098895e-15,
+      "orthogonality": 4.440892098500626e-16,
+      "null_residual": 2.3023214622980226e-16,
+      "rank": 6,
+      "kcl": 1.5135825671061044e-14,
+      "gauge_error": 4.710277376051326e-16
+    },
+    {
+      "grid": 14,
+      "op": 1,
+      "port_count": 5,
+      "nullity": 10,
+      "steady_kcl": 1.4458497151625688e-14,
+      "orthogonality": 4.440892098500626e-16,
+      "null_residual": 2.23850503436879e-16,
+      "rank": 6,
+      "kcl": 2.597880362541306e-14,
+      "gauge_error": 4.0029660424867215e-16
+    },
+    {
+      "grid": 39,
+      "op": 0,
+      "port_count": 11,
+      "nullity": 22,
+      "steady_kcl": 1.1718571004216928e-13,
+      "orthogonality": 4.440892098500626e-16,
+      "null_residual": 2.4518804105515516e-16,
+      "rank": 20,
+      "kcl": 2.8601000057305346e-13,
+      "gauge_error": 4.577566798522237e-16
+    },
+    {
+      "grid": 39,
+      "op": 1,
+      "port_count": 11,
+      "nullity": 22,
+      "steady_kcl": 2.2737367544323206e-13,
+      "orthogonality": 4.440892098500626e-16,
+      "null_residual": 3.174844993702106e-16,
+      "rank": 20,
+      "kcl": 3.13928041384408e-13,
+      "gauge_error": 4.710277376051326e-16
+    },
+    {
+      "grid": 118,
+      "op": 0,
+      "port_count": 54,
+      "nullity": 108,
+      "steady_kcl": 1.10990323433763e-13,
+      "orthogonality": 1.7763568394002505e-15,
+      "null_residual": 6.147791320343912e-16,
+      "rank": 66,
+      "kcl": 1.7288250917028502e-13,
+      "gauge_error": 4.652682298944613e-16
+    },
+    {
+      "grid": 118,
+      "op": 1,
+      "port_count": 54,
+      "nullity": 108,
+      "steady_kcl": 4.0194366942304644e-14,
+      "orthogonality": 2.1094237467877974e-15,
+      "null_residual": 5.024315135997944e-16,
+      "rank": 66,
+      "kcl": 1.530555893832145e-13,
+      "gauge_error": 5.661048867003677e-16
+    }
+  ],
+  "synthetic_trials": 1000,
+  "max_svd_direct_error": 3.1086244689504383e-15,
+  "max_gauge_error": 5.661048867003677e-16,
+  "max_identity_error": 1.8639603749370792e-14,
+  "passed": true
+}

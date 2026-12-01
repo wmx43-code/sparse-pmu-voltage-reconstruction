@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+# Large simulated event data are archived on Zenodo (see DATA_MANIFEST.sha256)
+*.npz
+!method/r9_wecc243/real_pmu_noise/lbnl_noise_bank.npz
+lbnl_raw/
+figures/

@@ -1,0 +1,153 @@
+{
+  "cachekey": {
+    "fit_sha": "b29574661ef7c629974ee7dcb66ea1a3e39f240db92da91c22110b0fe6cdcec0",
+    "solver_sha": "8ac5d684420f75102ff0eaa9432fac6b4a1ebf46f62acaa9e9a187f04238014a",
+    "runner_sha": "10e1249232e63476b7dcca07a191947d091c22a0cac40471337b79947c216ac2",
+    "pilot": true,
+    "holds": [
+      0
+    ],
+    "replicas": [
+      0
+    ]
+  },
+  "records": [
+    {
+      "fallback": false,
+      "reason": "",
+      "gn_steps": 2,
+      "accepted_steps": 2,
+      "objectives": [
+        10991.496643016493,
+        10946.32568392952,
+        10946.325483159919
+      ],
+      "iteration_audits": [
+        {
+          "algebraic_discrete_residual": 1.1641336982934347e-11,
+          "max_newton": 3,
+          "scaled_gy_condition_samples": [
+            146.9251976809553,
+            146.77747207940428,
+            146.97991573364155
+          ],
+          "scaled_gy_smin": 0.01094801331515638
+        },
+        {
+          "algebraic_discrete_residual": 1.2143201374992253e-11,
+          "max_newton": 3,
+          "scaled_gy_condition_samples": [
+            146.9251976809553,
+            146.7848508488242,
+            146.9842714660807
+          ],
+          "scaled_gy_smin": 0.010947308344183507
+        },
+        {
+          "algebraic_discrete_residual": 1.214226397379392e-11,
+          "max_newton": 3,
+          "scaled_gy_condition_samples": [
+            146.9251976809553,
+            146.78488298064656,
+            146.984326888325
+          ],
+          "scaled_gy_smin": 0.010947302516004983
+        }
+      ],
+      "algebraic_discrete_residual": 1.214226397379392e-11,
+      "max_newton": 3,
+      "scaled_gy_condition_samples": [
+        146.9251976809553,
+        146.78488298064656,
+        146.984326888325
+      ],
+      "scaled_gy_smin": 0.010947302516004983,
+      "local_edf": 34.4131123897895,
+      "local_noise_rms": 0.00040427330824181507,
+      "coefficient_norm": 2.6431837634667774,
+      "grid": 118,
+      "event": 4,
+      "fold": 2,
+      "source": 22,
+      "replica": 0,
+      "hold": -1
+    },
+    {
+      "fallback": false,
+      "reason": "",
+      "gn_steps": 2,
+      "accepted_steps": 2,
+      "objectives": [
+        10728.39662165727,
+        10683.43180994282,
+        10683.43160620684
+      ],
+      "iteration_audits": [
+        {
+          "algebraic_discrete_residual": 1.16833758379703e-11,
+          "max_newton": 3,
+          "scaled_gy_condition_samples": [
+            146.9251976809553,
+            146.77704589479012,
+            146.98147176735716
+          ],
+          "scaled_gy_smin": 0.010947826114045954
+        },
+        {
+          "algebraic_discrete_residual": 1.2181305877184688e-11,
+          "max_newton": 3,
+          "scaled_gy_condition_samples": [
+            146.9251976809553,
+            146.7844574579246,
+            146.98584501484845
+          ],
+          "scaled_gy_smin": 0.010947116941744882
+        },
+        {
+          "algebraic_discrete_residual": 1.2176563793722672e-11,
+          "max_newton": 3,
+          "scaled_gy_condition_samples": [
+            146.9251976809553,
+            146.78448951023054,
+            146.9859000654104
+          ],
+          "scaled_gy_smin": 0.010947111170809487
+        }
+      ],
+      "algebraic_discrete_residual": 1.2176563793722672e-11,
+      "max_newton": 3,
+      "scaled_gy_condition_samples": [
+        146.9251976809553,
+        146.78448951023054,
+        146.9859000654104
+      ],
+      "scaled_gy_smin": 0.010947111170809487,
+      "local_edf": 34.412475453365964,
+      "local_noise_rms": 0.000404343269306895,
+      "coefficient_norm": 2.6465330397530225,
+      "grid": 118,
+      "event": 4,
+      "fold": 2,
+      "source": 22,
+      "replica": 0,
+      "hold": 64
+    }
+  ],
+  "loo": [
+    {
+      "event": 4,
+      "hold": 64,
+      "replica": 0,
+      "C04": [
+        1.3997341145471454e-05,
+        0.00010201088946130706,
+        7.480237421786022e-05
+      ],
+      "BB_PMU": [
+        1.3981625366123644e-05,
+        0.00010199692742772175,
+        7.48026566560707e-05
+      ]
+    }
+  ]
+}

@@ -1,0 +1,206 @@
+[
+  {
+    "cohort": "R4",
+    "grid": 14,
+    "op": 0,
+    "pzip": [
+      0.0,
+      0.0,
+      1.0
+    ],
+    "qzip": [
+      0.0,
+      0.0,
+      1.0
+    ],
+    "equiv_admittance_error": 3.1031676915590914e-17,
+    "public_kcl_max": 7.160723346098895e-15
+  },
+  {
+    "cohort": "R4",
+    "grid": 14,
+    "op": 1,
+    "pzip": [
+      0.0,
+      0.0,
+      1.0
+    ],
+    "qzip": [
+      0.0,
+      0.0,
+      1.0
+    ],
+    "equiv_admittance_error": 3.1031676915590914e-17,
+    "public_kcl_max": 1.4458497151625688e-14
+  },
+  {
+    "cohort": "R4",
+    "grid": 39,
+    "op": 0,
+    "pzip": [
+      0.0,
+      0.0,
+      1.0
+    ],
+    "qzip": [
+      0.0,
+      0.0,
+      1.0
+    ],
+    "equiv_admittance_error": 4.440892098500626e-16,
+    "public_kcl_max": 1.1718571004216928e-13
+  },
+  {
+    "cohort": "R4",
+    "grid": 39,
+    "op": 1,
+    "pzip": [
+      0.0,
+      0.0,
+      1.0
+    ],
+    "qzip": [
+      0.0,
+      0.0,
+      1.0
+    ],
+    "equiv_admittance_error": 4.440892098500626e-16,
+    "public_kcl_max": 2.2737367544323206e-13
+  },
+  {
+    "cohort": "R4",
+    "grid": 118,
+    "op": 0,
+    "pzip": [
+      0.0,
+      0.0,
+      1.0
+    ],
+    "qzip": [
+      0.0,
+      0.0,
+      1.0
+    ],
+    "equiv_admittance_error": 1.2412670766236366e-16,
+    "public_kcl_max": 1.10990323433763e-13
+  },
+  {
+    "cohort": "R4",
+    "grid": 118,
+    "op": 1,
+    "pzip": [
+      0.0,
+      0.0,
+      1.0
+    ],
+    "qzip": [
+      0.0,
+      0.0,
+      1.0
+    ],
+    "equiv_admittance_error": 1.2412670766236366e-16,
+    "public_kcl_max": 4.0194366942304644e-14
+  },
+  {
+    "cohort": "D_mis",
+    "grid": 14,
+    "op": 0,
+    "pzip": [
+      0.0,
+      0.0,
+      1.0
+    ],
+    "qzip": [
+      0.0,
+      0.0,
+      1.0
+    ],
+    "equiv_admittance_error": 5.551115123125783e-17,
+    "public_kcl_max": 1.0986160316453369e-14
+  },
+  {
+    "cohort": "D_mis",
+    "grid": 14,
+    "op": 1,
+    "pzip": [
+      0.0,
+      0.0,
+      1.0
+    ],
+    "qzip": [
+      0.0,
+      0.0,
+      1.0
+    ],
+    "equiv_admittance_error": 5.551115123125783e-17,
+    "public_kcl_max": 7.160723346098895e-15
+  },
+  {
+    "cohort": "D_mis",
+    "grid": 39,
+    "op": 0,
+    "pzip": [
+      0.0,
+      0.0,
+      1.0
+    ],
+    "qzip": [
+      0.0,
+      0.0,
+      1.0
+    ],
+    "equiv_admittance_error": 8.881784197001252e-16,
+    "public_kcl_max": 1.2710574864626038e-13
+  },
+  {
+    "cohort": "D_mis",
+    "grid": 39,
+    "op": 1,
+    "pzip": [
+      0.0,
+      0.0,
+      1.0
+    ],
+    "qzip": [
+      0.0,
+      0.0,
+      1.0
+    ],
+    "equiv_admittance_error": 8.881784197001252e-16,
+    "public_kcl_max": 1.7419169285135556e-13
+  },
+  {
+    "cohort": "D_mis",
+    "grid": 118,
+    "op": 0,
+    "pzip": [
+      0.0,
+      0.0,
+      1.0
+    ],
+    "qzip": [
+      0.0,
+      0.0,
+      1.0
+    ],
+    "equiv_admittance_error": 1.2412670766236366e-16,
+    "public_kcl_max": 4.0194366942304644e-14
+  },
+  {
+    "cohort": "D_mis",
+    "grid": 118,
+    "op": 1,
+    "pzip": [
+      0.0,
+      0.0,
+      1.0
+    ],
+    "qzip": [
+      0.0,
+      0.0,
+      1.0
+    ],
+    "equiv_admittance_error": 1.2412670766236366e-16,
+    "public_kcl_max": 9.099386826154683e-14
+  }
+]

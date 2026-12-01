@@ -1,0 +1,2047 @@
+{
+  "cohort": "R4",
+  "grid": 39,
+  "events": 48,
+  "replicas": 4,
+  "holds": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+  ],
+  "choices": [
+    {
+      "cohort": "R4",
+      "grid": 39,
+      "fold": 0,
+      "train_events": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        34,
+        35,
+        36,
+        37,
+        38,
+        39,
+        42,
+        43,
+        44,
+        45,
+        46,
+        47
+      ],
+      "heldout_events": [
+        0,
+        1,
+        8,
+        9,
+        16,
+        17,
+        24,
+        25,
+        32,
+        33,
+        40,
+        41
+      ],
+      "selected": [
+        0.0,
+        0
+      ],
+      "R4_fixed": [
+        0.0,
+        0
+      ],
+      "inner_scores": {
+        "(0.0, 0)": 1.4800027284716254e-05,
+        "(10.0, 6)": 1.4800044361006595e-05,
+        "(10.0, 12)": 1.4801533354033305e-05,
+        "(10.0, 32)": 1.480247285343484e-05,
+        "(1.0, 6)": 1.487371960036419e-05,
+        "(1.0, 12)": 1.4917037793790847e-05,
+        "(1.0, 32)": 1.4937724206377845e-05,
+        "(0.1, 6)": 1.5966541151838295e-05,
+        "(0.1, 12)": 1.671011243299968e-05,
+        "(0.1, 32)": 1.6998343324693743e-05,
+        "(0.01, 6)": 2.751901598479257e-05,
+        "(0.01, 12)": 3.445329843513241e-05,
+        "(0.01, 32)": 3.671969155262553e-05
+      },
+      "selection": "training-source core-PMU LOO only"
+    },
+    {
+      "cohort": "R4",
+      "grid": 39,
+      "fold": 1,
+      "train_events": [
+        0,
+        1,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        28,
+        29,
+        30,
+        31,
+        32,
+        33,
+        36,
+        37,
+        38,
+        39,
+        40,
+        41,
+        44,
+        45,
+        46,
+        47
+      ],
+      "heldout_events": [
+        2,
+        3,
+        10,
+        11,
+        18,
+        19,
+        26,
+        27,
+        34,
+        35,
+        42,
+        43
+      ],
+      "selected": [
+        0.0,
+        0
+      ],
+      "R4_fixed": [
+        0.0,
+        0
+      ],
+      "inner_scores": {
+        "(0.0, 0)": 1.4772171850727933e-05,
+        "(10.0, 6)": 1.4774286910675383e-05,
+        "(10.0, 12)": 1.4774752019831523e-05,
+        "(10.0, 32)": 1.4775148166734388e-05,
+        "(1.0, 6)": 1.487239330288407e-05,
+        "(1.0, 12)": 1.4911195321556116e-05,
+        "(1.0, 32)": 1.4930200244056098e-05,
+        "(0.1, 6)": 1.6165126595230625e-05,
+        "(0.1, 12)": 1.698515136154849e-05,
+        "(0.1, 32)": 1.73131982613734e-05,
+        "(0.01, 6)": 2.9514803358740373e-05,
+        "(0.01, 12)": 3.7589064431946956e-05,
+        "(0.01, 32)": 4.026840448237805e-05
+      },
+      "selection": "training-source core-PMU LOO only"
+    },
+    {
+      "cohort": "R4",
+      "grid": 39,
+      "fold": 2,
+      "train_events": [
+        0,
+        1,
+        2,
+        3,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        30,
+        31,
+        32,
+        33,
+        34,
+        35,
+        38,
+        39,
+        40,
+        41,
+        42,
+        43,
+        46,
+        47
+      ],
+      "heldout_events": [
+        4,
+        5,
+        12,
+        13,
+        20,
+        21,
+        28,
+        29,
+        36,
+        37,
+        44,
+        45
+      ],
+      "selected": [
+        10.0,
+        12
+      ],
+      "R4_fixed": [
+        10.0,
+        12
+      ],
+      "inner_scores": {
+        "(0.0, 0)": 1.3708839871426454e-05,
+        "(10.0, 6)": 1.3706670217232362e-05,
+        "(10.0, 12)": 1.3706582012402628e-05,
+        "(10.0, 32)": 1.3706882831941852e-05,
+        "(1.0, 6)": 1.3750832056909187e-05,
+        "(1.0, 12)": 1.3781111280254314e-05,
+        "(1.0, 32)": 1.3797533160787343e-05,
+        "(0.1, 6)": 1.4753389445080953e-05,
+        "(0.1, 12)": 1.548383151144954e-05,
+        "(0.1, 32)": 1.5778580157312345e-05,
+        "(0.01, 6)": 2.774127538077001e-05,
+        "(0.01, 12)": 3.518093331767771e-05,
+        "(0.01, 32)": 3.7571099026944464e-05
+      },
+      "selection": "training-source core-PMU LOO only"
+    },
+    {
+      "cohort": "R4",
+      "grid": 39,
+      "fold": 3,
+      "train_events": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        32,
+        33,
+        34,
+        35,
+        36,
+        37,
+        40,
+        41,
+        42,
+        43,
+        44,
+        45
+      ],
+      "heldout_events": [
+        6,
+        7,
+        14,
+        15,
+        22,
+        23,
+        30,
+        31,
+        38,
+        39,
+        46,
+        47
+      ],
+      "selected": [
+        10.0,
+        6
+      ],
+      "R4_fixed": [
+        10.0,
+        6
+      ],
+      "inner_scores": {
+        "(0.0, 0)": 1.4850939957713952e-05,
+        "(10.0, 6)": 1.4849722211683869e-05,
+        "(10.0, 12)": 1.4851153008513195e-05,
+        "(10.0, 32)": 1.4851804304676304e-05,
+        "(1.0, 6)": 1.4916846991285425e-05,
+        "(1.0, 12)": 1.4961391234482504e-05,
+        "(1.0, 32)": 1.4981432124201772e-05,
+        "(0.1, 6)": 1.6117135421842914e-05,
+        "(0.1, 12)": 1.6930517053409042e-05,
+        "(0.1, 32)": 1.725068004967165e-05,
+        "(0.01, 6)": 2.979945511033543e-05,
+        "(0.01, 12)": 3.7800605487687296e-05,
+        "(0.01, 32)": 4.043967402754506e-05
+      },
+      "selection": "training-source core-PMU LOO only"
+    }
+  ],
+  "source_fold": {
+    "1": 0,
+    "4": 1,
+    "8": 2,
+    "11": 3,
+    "15": 0,
+    "18": 1,
+    "22": 2,
+    "25": 3,
+    "29": 0,
+    "32": 1,
+    "36": 2,
+    "39": 3
+  },
+  "run_lock_sha": "5078842d28d02354e82c03f9d9104762c33d04a2c71498c0b5bdeb114fe048f7",
+  "diagnostics": [
+    {
+      "event": 0,
+      "fold": 0,
+      "model": "N01-PAL",
+      "config": [
+        0.0,
+        0
+      ],
+      "port_count": 11,
+      "nullity": 22,
+      "steady_kcl": 1.1718571004216928e-13,
+      "orthogonality": 4.440892098500626e-16,
+      "null_residual": 2.4518804105515516e-16,
+      "off": true,
+      "fallback": false
+    },
+    {
+      "event": 0,
+      "fold": 0,
+      "model": "N01-PAL-R4-fixed",
+      "config": [
+        0.0,
+        0
+      ],
+      "port_count": 11,
+      "nullity": 22,
+      "steady_kcl": 1.1718571004216928e-13,
+      "orthogonality": 4.440892098500626e-16,
+      "null_residual": 2.4518804105515516e-16,
+      "off": true,
+      "fallback": false
+    },
+    {
+      "event": 1,
+      "fold": 0,
+      "model": "N01-PAL",
+      "config": [
+        0.0,
+        0
+      ],
+      "port_count": 11,
+      "nullity": 22,
+      "steady_kcl": 1.1718571004216928e-13,
+      "orthogonality": 4.440892098500626e-16,
+      "null_residual": 2.4518804105515516e-16,
+      "off": true,
+      "fallback": false
+    },
+    {
+      "event": 1,
+      "fold": 0,
+      "model": "N01-PAL-R4-fixed",
+      "config": [
+        0.0,
+        0
+      ],
+      "port_count": 11,
+      "nullity": 22,
+      "steady_kcl": 1.1718571004216928e-13,
+      "orthogonality": 4.440892098500626e-16,
+      "null_residual": 2.4518804105515516e-16,
+      "off": true,
+      "fallback": false
+    },
+    {
+      "event": 8,
+      "fold": 0,
+      "model": "N01-PAL",
+      "config": [
+        0.0,
+        0
+      ],
+      "port_count": 11,
+      "nullity": 22,
+      "steady_kcl": 1.1718571004216928e-13,
+      "orthogonality": 4.440892098500626e-16,
+      "null_residual": 2.5024817454091323e-16,
+      "off": true,
+      "fallback": false
+    },
+    {
+      "event": 8,
+      "fold": 0,
+      "model": "N01-PAL-R4-fixed",
+      "config": [
+        0.0,
+        0
+      ],
+      "port_count": 11,
+      "nullity": 22,
+      "steady_kcl": 1.1718571004216928e-13,
+      "orthogonality": 4.440892098500626e-16,
+      "null_residual": 2.5024817454091323e-16,
+      "off": true,
+      "fallback": false
+    },
+    {
+      "event": 9,
+      "fold": 0,
+      "model": "N01-PAL",
+      "config": [
+        0.0,
+        0
+      ],
+      "port_count": 11,
+      "nullity": 22,
+      "steady_kcl": 1.1718571004216928e-13,
+      "orthogonality": 4.440892098500626e-16,
+      "null_residual": 2.5024817454091323e-16,
+      "off": true,
+      "fallback": false
+    },
+    {
+      "event": 9,
+      "fold": 0,
+      "model": "N01-PAL-R4-fixed",
+      "config": [
+        0.0,
+        0
+      ],
+      "port_count": 11,
+      "nullity": 22,
+      "steady_kcl": 1.1718571004216928e-13,
+      "orthogonality": 4.440892098500626e-16,
+      "null_residual": 2.5024817454091323e-16,
+      "off": true,
+      "fallback": false
+    },
+    {
+      "event": 16,
+      "fold": 0,
+      "model": "N01-PAL",
+      "config": [
+        0.0,
+        0
+      ],
+      "port_count": 11,
+      "nullity": 22,
+      "steady_kcl": 1.1718571004216928e-13,
+      "orthogonality": 7.771561172376096e-16,
+      "null_residual": 2.2537501558214053e-16,
+      "off": true,
+      "fallback": false
+    },
+    {
+      "event": 16,
+      "fold": 0,
+      "model": "N01-PAL-R4-fixed",
+      "config": [
+        0.0,
+        0
+      ],
+      "port_count": 11,
+      "nullity": 22,
+      "steady_kcl": 1.1718571004216928e-13,
+      "orthogonality": 7.771561172376096e-16,
+      "null_residual": 2.2537501558214053e-16,
+      "off": true,
+      "fallback": false
+    },
+    {
+      "event": 17,
+      "fold": 0,
+      "model": "N01-PAL",
+      "config": [
+        0.0,
+        0
+      ],
+      "port_count": 11,
+      "nullity": 22,
+      "steady_kcl": 1.1718571004216928e-13,
+      "orthogonality": 7.771561172376096e-16,
+      "null_residual": 2.2537501558214053e-16,
+      "off": true,
+      "fallback": false
+    },
+    {
+      "event": 17,
+      "fold": 0,
+      "model": "N01-PAL-R4-fixed",
+      "config": [
+        0.0,
+        0
+      ],
+      "port_count": 11,
+      "nullity": 22,
+      "steady_kcl": 1.1718571004216928e-13,
+      "orthogonality": 7.771561172376096e-16,
+      "null_residual": 2.2537501558214053e-16,
+      "off": true,
+      "fallback": false
+    },
+    {
+      "event": 24,
+      "fold": 0,
+      "model": "N01-PAL",
+      "config": [
+        0.0,
+        0
+      ],
+      "port_count": 11,
+      "nullity": 22,
+      "steady_kcl": 2.2737367544323206e-13,
+      "orthogonality": 4.440892098500626e-16,
+      "null_residual": 3.174844993702106e-16,
+      "off": true,
+      "fallback": false
+    },
+    {
+      "event": 24,
+      "fold": 0,
+      "model": "N01-PAL-R4-fixed",
+      "config": [
+        0.0,
+        0
+      ],
+      "port_count": 11,
+      "nullity": 22,
+      "steady_kcl": 2.2737367544323206e-13,
+      "orthogonality": 4.440892098500626e-16,
+      "null_residual": 3.174844993702106e-16,
+      "off": true,
+      "fallback": false
+    },
+    {
+      "event": 25,
+      "fold": 0,
+      "model": "N01-PAL",
+      "config": [
+        0.0,
+        0
+      ],
+      "port_count": 11,
+      "nullity": 22,
+      "steady_kcl": 2.2737367544323206e-13,
+      "orthogonality": 4.440892098500626e-16,
+      "null_residual": 3.174844993702106e-16,
+      "off": true,
+      "fallback": false
+    },
+    {
+      "event": 25,
+      "fold": 0,
+      "model": "N01-PAL-R4-fixed",
+      "config": [
+        0.0,
+        0
+      ],
+      "port_count": 11,
+      "nullity": 22,
+      "steady_kcl": 2.2737367544323206e-13,
+      "orthogonality": 4.440892098500626e-16,
+      "null_residual": 3.174844993702106e-16,
+      "off": true,
+      "fallback": false
+    },
+    {
+      "event": 32,
+      "fold": 0,
+      "model": "N01-PAL",
+      "config": [
+        0.0,
+        0
+      ],
+      "port_count": 11,
+      "nullity": 22,
+      "steady_kcl": 2.2737367544323206e-13,
+      "orthogonality": 4.440892098500626e-16,
+      "null_residual": 2.0794973326477699e-16,
+      "off": true,
+      "fallback": false
+    },
+    {
+      "event": 32,
+      "fold": 0,
+      "model": "N01-PAL-R4-fixed",
+      "config": [
+        0.0,
+        0
+      ],
+      "port_count": 11,
+      "nullity": 22,
+      "steady_kcl": 2.2737367544323206e-13,
+      "orthogonality": 4.440892098500626e-16,
+      "null_residual": 2.0794973326477699e-16,
+      "off": true,
+      "fallback": false
+    },
+    {
+      "event": 33,
+      "fold": 0,
+      "model": "N01-PAL",
+      "config": [
+        0.0,
+        0
+      ],
+      "port_count": 11,
+      "nullity": 22,
+      "steady_kcl": 2.2737367544323206e-13,
+      "orthogonality": 4.440892098500626e-16,
+      "null_residual": 2.0794973326477699e-16,
+      "off": true,
+      "fallback": false
+    },
+    {
+      "event": 33,
+      "fold": 0,
+      "model": "N01-PAL-R4-fixed",
+      "config": [
+        0.0,
+        0
+      ],
+      "port_count": 11,
+      "nullity": 22,
+      "steady_kcl": 2.2737367544323206e-13,
+      "orthogonality": 4.440892098500626e-16,
+      "null_residual": 2.0794973326477699e-16,
+      "off": true,
+      "fallback": false
+    },
+    {
+      "event": 40,
+      "fold": 0,
+      "model": "N01-PAL",
+      "config": [
+        0.0,
+        0
+      ],
+      "port_count": 11,
+      "nullity": 22,
+      "steady_kcl": 2.2737367544323206e-13,
+      "orthogonality": 4.440892098500626e-16,
+      "null_residual": 2.4643727472161815e-16,
+      "off": true,
+      "fallback": false
+    },
+    {
+      "event": 40,
+      "fold": 0,
+      "model": "N01-PAL-R4-fixed",
+      "config": [
+        0.0,
+        0
+      ],
+      "port_count": 11,
+      "nullity": 22,
+      "steady_kcl": 2.2737367544323206e-13,
+      "orthogonality": 4.440892098500626e-16,
+      "null_residual": 2.4643727472161815e-16,
+      "off": true,
+      "fallback": false
+    },
+    {
+      "event": 41,
+      "fold": 0,
+      "model": "N01-PAL",
+      "config": [
+        0.0,
+        0
+      ],
+      "port_count": 11,
+      "nullity": 22,
+      "steady_kcl": 2.2737367544323206e-13,
+      "orthogonality": 4.440892098500626e-16,
+      "null_residual": 2.4643727472161815e-16,
+      "off": true,
+      "fallback": false
+    },
+    {
+      "event": 41,
+      "fold": 0,
+      "model": "N01-PAL-R4-fixed",
+      "config": [
+        0.0,
+        0
+      ],
+      "port_count": 11,
+      "nullity": 22,
+      "steady_kcl": 2.2737367544323206e-13,
+      "orthogonality": 4.440892098500626e-16,
+      "null_residual": 2.4643727472161815e-16,
+      "off": true,
+      "fallback": false
+    },
+    {
+      "event": 2,
+      "fold": 1,
+      "model": "N01-PAL",
+      "config": [
+        0.0,
+        0
+      ],
+      "port_count": 11,
+      "nullity": 22,
+      "steady_kcl": 1.1718571004216928e-13,
+      "orthogonality": 4.440892098500626e-16,
+      "null_residual": 2.707035454168577e-16,
+      "off": true,
+      "fallback": false
+    },
+    {
+      "event": 2,
+      "fold": 1,
+      "model": "N01-PAL-R4-fixed",
+      "config": [
+        0.0,
+        0
+      ],
+      "port_count": 11,
+      "nullity": 22,
+      "steady_kcl": 1.1718571004216928e-13,
+      "orthogonality": 4.440892098500626e-16,
+      "null_residual": 2.707035454168577e-16,
+      "off": true,
+      "fallback": false
+    },
+    {
+      "event": 3,
+      "fold": 1,
+      "model": "N01-PAL",
+      "config": [
+        0.0,
+        0
+      ],
+      "port_count": 11,
+      "nullity": 22,
+      "steady_kcl": 1.1718571004216928e-13,
+      "orthogonality": 4.440892098500626e-16,
+      "null_residual": 2.707035454168577e-16,
+      "off": true,
+      "fallback": false
+    },
+    {
+      "event": 3,
+      "fold": 1,
+      "model": "N01-PAL-R4-fixed",
+      "config": [
+        0.0,
+        0
+      ],
+      "port_count": 11,
+      "nullity": 22,
+      "steady_kcl": 1.1718571004216928e-13,
+      "orthogonality": 4.440892098500626e-16,
+      "null_residual": 2.707035454168577e-16,
+      "off": true,
+      "fallback": false
+    },
+    {
+      "event": 10,
+      "fold": 1,
+      "model": "N01-PAL",
+      "config": [
+        0.0,
+        0
+      ],
+      "port_count": 11,
+      "nullity": 22,
+      "steady_kcl": 1.1718571004216928e-13,
+      "orthogonality": 6.661338147750939e-16,
+      "null_residual": 2.3206281415902123e-16,
+      "off": true,
+      "fallback": false
+    },
+    {
+      "event": 10,
+      "fold": 1,
+      "model": "N01-PAL-R4-fixed",
+      "config": [
+        0.0,
+        0
+      ],
+      "port_count": 11,
+      "nullity": 22,
+      "steady_kcl": 1.1718571004216928e-13,
+      "orthogonality": 6.661338147750939e-16,
+      "null_residual": 2.3206281415902123e-16,
+      "off": true,
+      "fallback": false
+    },
+    {
+      "event": 11,
+      "fold": 1,
+      "model": "N01-PAL",
+      "config": [
+        0.0,
+        0
+      ],
+      "port_count": 11,
+      "nullity": 22,
+      "steady_kcl": 1.1718571004216928e-13,
+      "orthogonality": 6.661338147750939e-16,
+      "null_residual": 2.3206281415902123e-16,
+      "off": true,
+      "fallback": false
+    },
+    {
+      "event": 11,
+      "fold": 1,
+      "model": "N01-PAL-R4-fixed",
+      "config": [
+        0.0,
+        0
+      ],
+      "port_count": 11,
+      "nullity": 22,
+      "steady_kcl": 1.1718571004216928e-13,
+      "orthogonality": 6.661338147750939e-16,
+      "null_residual": 2.3206281415902123e-16,
+      "off": true,
+      "fallback": false
+    },
+    {
+      "event": 18,
+      "fold": 1,
+      "model": "N01-PAL",
+      "config": [
+        0.0,
+        0
+      ],
+      "port_count": 10,
+      "nullity": 20,
+      "steady_kcl": 1.1718571004216928e-13,
+      "orthogonality": 2.573556264539255e-16,
+      "null_residual": 2.192252582058551e-16,
+      "off": true,
+      "fallback": false
+    },
+    {
+      "event": 18,
+      "fold": 1,
+      "model": "N01-PAL-R4-fixed",
+      "config": [
+        0.0,
+        0
+      ],
+      "port_count": 10,
+      "nullity": 20,
+      "steady_kcl": 1.1718571004216928e-13,
+      "orthogonality": 2.573556264539255e-16,
+      "null_residual": 2.192252582058551e-16,
+      "off": true,
+      "fallback": false
+    },
+    {
+      "event": 19,
+      "fold": 1,
+      "model": "N01-PAL",
+      "config": [
+        0.0,
+        0
+      ],
+      "port_count": 10,
+      "nullity": 20,
+      "steady_kcl": 1.1718571004216928e-13,
+      "orthogonality": 2.573556264539255e-16,
+      "null_residual": 2.192252582058551e-16,
+      "off": true,
+      "fallback": false
+    },
+    {
+      "event": 19,
+      "fold": 1,
+      "model": "N01-PAL-R4-fixed",
+      "config": [
+        0.0,
+        0
+      ],
+      "port_count": 10,
+      "nullity": 20,
+      "steady_kcl": 1.1718571004216928e-13,
+      "orthogonality": 2.573556264539255e-16,
+      "null_residual": 2.192252582058551e-16,
+      "off": true,
+      "fallback": false
+    },
+    {
+      "event": 26,
+      "fold": 1,
+      "model": "N01-PAL",
+      "config": [
+        0.0,
+        0
+      ],
+      "port_count": 11,
+      "nullity": 22,
+      "steady_kcl": 2.2737367544323206e-13,
+      "orthogonality": 4.440892098500626e-16,
+      "null_residual": 2.6321911130614843e-16,
+      "off": true,
+      "fallback": false
+    },
+    {
+      "event": 26,
+      "fold": 1,
+      "model": "N01-PAL-R4-fixed",
+      "config": [
+        0.0,
+        0
+      ],
+      "port_count": 11,
+      "nullity": 22,
+      "steady_kcl": 2.2737367544323206e-13,
+      "orthogonality": 4.440892098500626e-16,
+      "null_residual": 2.6321911130614843e-16,
+      "off": true,
+      "fallback": false
+    },
+    {
+      "event": 27,
+      "fold": 1,
+      "model": "N01-PAL",
+      "config": [
+        0.0,
+        0
+      ],
+      "port_count": 11,
+      "nullity": 22,
+      "steady_kcl": 2.2737367544323206e-13,
+      "orthogonality": 4.440892098500626e-16,
+      "null_residual": 2.6321911130614843e-16,
+      "off": true,
+      "fallback": false
+    },
+    {
+      "event": 27,
+      "fold": 1,
+      "model": "N01-PAL-R4-fixed",
+      "config": [
+        0.0,
+        0
+      ],
+      "port_count": 11,
+      "nullity": 22,
+      "steady_kcl": 2.2737367544323206e-13,
+      "orthogonality": 4.440892098500626e-16,
+      "null_residual": 2.6321911130614843e-16,
+      "off": true,
+      "fallback": false
+    },
+    {
+      "event": 34,
+      "fold": 1,
+      "model": "N01-PAL",
+      "config": [
+        0.0,
+        0
+      ],
+      "port_count": 11,
+      "nullity": 22,
+      "steady_kcl": 2.2737367544323206e-13,
+      "orthogonality": 6.661338147750939e-16,
+      "null_residual": 2.469261215639003e-16,
+      "off": true,
+      "fallback": false
+    },
+    {
+      "event": 34,
+      "fold": 1,
+      "model": "N01-PAL-R4-fixed",
+      "config": [
+        0.0,
+        0
+      ],
+      "port_count": 11,
+      "nullity": 22,
+      "steady_kcl": 2.2737367544323206e-13,
+      "orthogonality": 6.661338147750939e-16,
+      "null_residual": 2.469261215639003e-16,
+      "off": true,
+      "fallback": false
+    },
+    {
+      "event": 35,
+      "fold": 1,
+      "model": "N01-PAL",
+      "config": [
+        0.0,
+        0
+      ],
+      "port_count": 11,
+      "nullity": 22,
+      "steady_kcl": 2.2737367544323206e-13,
+      "orthogonality": 6.661338147750939e-16,
+      "null_residual": 2.469261215639003e-16,
+      "off": true,
+      "fallback": false
+    },
+    {
+      "event": 35,
+      "fold": 1,
+      "model": "N01-PAL-R4-fixed",
+      "config": [
+        0.0,
+        0
+      ],
+      "port_count": 11,
+      "nullity": 22,
+      "steady_kcl": 2.2737367544323206e-13,
+      "orthogonality": 6.661338147750939e-16,
+      "null_residual": 2.469261215639003e-16,
+      "off": true,
+      "fallback": false
+    },
+    {
+      "event": 42,
+      "fold": 1,
+      "model": "N01-PAL",
+      "config": [
+        0.0,
+        0
+      ],
+      "port_count": 10,
+      "nullity": 20,
+      "steady_kcl": 2.2737367544323206e-13,
+      "orthogonality": 4.440892098500626e-16,
+      "null_residual": 3.407269546203257e-16,
+      "off": true,
+      "fallback": false
+    },
+    {
+      "event": 42,
+      "fold": 1,
+      "model": "N01-PAL-R4-fixed",
+      "config": [
+        0.0,
+        0
+      ],
+      "port_count": 10,
+      "nullity": 20,
+      "steady_kcl": 2.2737367544323206e-13,
+      "orthogonality": 4.440892098500626e-16,
+      "null_residual": 3.407269546203257e-16,
+      "off": true,
+      "fallback": false
+    },
+    {
+      "event": 43,
+      "fold": 1,
+      "model": "N01-PAL",
+      "config": [
+        0.0,
+        0
+      ],
+      "port_count": 10,
+      "nullity": 20,
+      "steady_kcl": 2.2737367544323206e-13,
+      "orthogonality": 4.440892098500626e-16,
+      "null_residual": 3.407269546203257e-16,
+      "off": true,
+      "fallback": false
+    },
+    {
+      "event": 43,
+      "fold": 1,
+      "model": "N01-PAL-R4-fixed",
+      "config": [
+        0.0,
+        0
+      ],
+      "port_count": 10,
+      "nullity": 20,
+      "steady_kcl": 2.2737367544323206e-13,
+      "orthogonality": 4.440892098500626e-16,
+      "null_residual": 3.407269546203257e-16,
+      "off": true,
+      "fallback": false
+    },
+    {
+      "event": 4,
+      "fold": 2,
+      "model": "N01-PAL",
+      "config": [
+        10.0,
+        12
+      ],
+      "port_count": 11,
+      "nullity": 22,
+      "steady_kcl": 1.1718571004216928e-13,
+      "orthogonality": 4.440892098500626e-16,
+      "null_residual": 3.73950372732607e-16,
+      "off": false,
+      "fallback": false,
+      "observable_rank": 20,
+      "kcl_max": 3.410651390627462e-13,
+      "hidden_nullity": 2
+    },
+    {
+      "event": 4,
+      "fold": 2,
+      "model": "N01-PAL-R4-fixed",
+      "config": [
+        10.0,
+        12
+      ],
+      "port_count": 11,
+      "nullity": 22,
+      "steady_kcl": 1.1718571004216928e-13,
+      "orthogonality": 4.440892098500626e-16,
+      "null_residual": 3.73950372732607e-16,
+      "off": false,
+      "fallback": false,
+      "observable_rank": 20,
+      "kcl_max": 3.410651390627462e-13,
+      "hidden_nullity": 2
+    },
+    {
+      "event": 5,
+      "fold": 2,
+      "model": "N01-PAL",
+      "config": [
+        10.0,
+        12
+      ],
+      "port_count": 11,
+      "nullity": 22,
+      "steady_kcl": 1.1718571004216928e-13,
+      "orthogonality": 4.440892098500626e-16,
+      "null_residual": 3.73950372732607e-16,
+      "off": false,
+      "fallback": false,
+      "observable_rank": 20,
+      "kcl_max": 3.127195368032487e-13,
+      "hidden_nullity": 2
+    },
+    {
+      "event": 5,
+      "fold": 2,
+      "model": "N01-PAL-R4-fixed",
+      "config": [
+        10.0,
+        12
+      ],
+      "port_count": 11,
+      "nullity": 22,
+      "steady_kcl": 1.1718571004216928e-13,
+      "orthogonality": 4.440892098500626e-16,
+      "null_residual": 3.73950372732607e-16,
+      "off": false,
+      "fallback": false,
+      "observable_rank": 20,
+      "kcl_max": 3.127195368032487e-13,
+      "hidden_nullity": 2
+    },
+    {
+      "event": 12,
+      "fold": 2,
+      "model": "N01-PAL",
+      "config": [
+        10.0,
+        12
+      ],
+      "port_count": 11,
+      "nullity": 22,
+      "steady_kcl": 1.1718571004216928e-13,
+      "orthogonality": 4.440892098500626e-16,
+      "null_residual": 2.850296673628098e-16,
+      "off": false,
+      "fallback": false,
+      "observable_rank": 18,
+      "kcl_max": 3.838410785029632e-13,
+      "hidden_nullity": 4
+    },
+    {
+      "event": 12,
+      "fold": 2,
+      "model": "N01-PAL-R4-fixed",
+      "config": [
+        10.0,
+        12
+      ],
+      "port_count": 11,
+      "nullity": 22,
+      "steady_kcl": 1.1718571004216928e-13,
+      "orthogonality": 4.440892098500626e-16,
+      "null_residual": 2.850296673628098e-16,
+      "off": false,
+      "fallback": false,
+      "observable_rank": 18,
+      "kcl_max": 3.838410785029632e-13,
+      "hidden_nullity": 4
+    },
+    {
+      "event": 13,
+      "fold": 2,
+      "model": "N01-PAL",
+      "config": [
+        10.0,
+        12
+      ],
+      "port_count": 11,
+      "nullity": 22,
+      "steady_kcl": 1.1718571004216928e-13,
+      "orthogonality": 4.440892098500626e-16,
+      "null_residual": 2.850296673628098e-16,
+      "off": false,
+      "fallback": false,
+      "observable_rank": 18,
+      "kcl_max": 2.9918827623628345e-13,
+      "hidden_nullity": 4
+    },
+    {
+      "event": 13,
+      "fold": 2,
+      "model": "N01-PAL-R4-fixed",
+      "config": [
+        10.0,
+        12
+      ],
+      "port_count": 11,
+      "nullity": 22,
+      "steady_kcl": 1.1718571004216928e-13,
+      "orthogonality": 4.440892098500626e-16,
+      "null_residual": 2.850296673628098e-16,
+      "off": false,
+      "fallback": false,
+      "observable_rank": 18,
+      "kcl_max": 2.9918827623628345e-13,
+      "hidden_nullity": 4
+    },
+    {
+      "event": 20,
+      "fold": 2,
+      "model": "N01-PAL",
+      "config": [
+        10.0,
+        12
+      ],
+      "port_count": 10,
+      "nullity": 20,
+      "steady_kcl": 1.1718571004216928e-13,
+      "orthogonality": 2.573556264539255e-16,
+      "null_residual": 2.192252582058551e-16,
+      "off": false,
+      "fallback": false,
+      "observable_rank": 18,
+      "kcl_max": 3.711863282265135e-13,
+      "hidden_nullity": 2
+    },
+    {
+      "event": 20,
+      "fold": 2,
+      "model": "N01-PAL-R4-fixed",
+      "config": [
+        10.0,
+        12
+      ],
+      "port_count": 10,
+      "nullity": 20,
+      "steady_kcl": 1.1718571004216928e-13,
+      "orthogonality": 2.573556264539255e-16,
+      "null_residual": 2.192252582058551e-16,
+      "off": false,
+      "fallback": false,
+      "observable_rank": 18,
+      "kcl_max": 3.711863282265135e-13,
+      "hidden_nullity": 2
+    },
+    {
+      "event": 21,
+      "fold": 2,
+      "model": "N01-PAL",
+      "config": [
+        10.0,
+        12
+      ],
+      "port_count": 10,
+      "nullity": 20,
+      "steady_kcl": 1.1718571004216928e-13,
+      "orthogonality": 2.573556264539255e-16,
+      "null_residual": 2.192252582058551e-16,
+      "off": false,
+      "fallback": false,
+      "observable_rank": 18,
+      "kcl_max": 2.7335124829152373e-13,
+      "hidden_nullity": 2
+    },
+    {
+      "event": 21,
+      "fold": 2,
+      "model": "N01-PAL-R4-fixed",
+      "config": [
+        10.0,
+        12
+      ],
+      "port_count": 10,
+      "nullity": 20,
+      "steady_kcl": 1.1718571004216928e-13,
+      "orthogonality": 2.573556264539255e-16,
+      "null_residual": 2.192252582058551e-16,
+      "off": false,
+      "fallback": false,
+      "observable_rank": 18,
+      "kcl_max": 2.7335124829152373e-13,
+      "hidden_nullity": 2
+    },
+    {
+      "event": 28,
+      "fold": 2,
+      "model": "N01-PAL",
+      "config": [
+        10.0,
+        12
+      ],
+      "port_count": 11,
+      "nullity": 22,
+      "steady_kcl": 2.2737367544323206e-13,
+      "orthogonality": 7.771561172376096e-16,
+      "null_residual": 2.660978085432936e-16,
+      "off": false,
+      "fallback": false,
+      "observable_rank": 20,
+      "kcl_max": 4.2811305431559667e-13,
+      "hidden_nullity": 2
+    },
+    {
+      "event": 28,
+      "fold": 2,
+      "model": "N01-PAL-R4-fixed",
+      "config": [
+        10.0,
+        12
+      ],
+      "port_count": 11,
+      "nullity": 22,
+      "steady_kcl": 2.2737367544323206e-13,
+      "orthogonality": 7.771561172376096e-16,
+      "null_residual": 2.660978085432936e-16,
+      "off": false,
+      "fallback": false,
+      "observable_rank": 20,
+      "kcl_max": 4.2811305431559667e-13,
+      "hidden_nullity": 2
+    },
+    {
+      "event": 29,
+      "fold": 2,
+      "model": "N01-PAL",
+      "config": [
+        10.0,
+        12
+      ],
+      "port_count": 11,
+      "nullity": 22,
+      "steady_kcl": 2.2737367544323206e-13,
+      "orthogonality": 7.771561172376096e-16,
+      "null_residual": 2.660978085432936e-16,
+      "off": false,
+      "fallback": false,
+      "observable_rank": 20,
+      "kcl_max": 3.5670731499161655e-13,
+      "hidden_nullity": 2
+    },
+    {
+      "event": 29,
+      "fold": 2,
+      "model": "N01-PAL-R4-fixed",
+      "config": [
+        10.0,
+        12
+      ],
+      "port_count": 11,
+      "nullity": 22,
+      "steady_kcl": 2.2737367544323206e-13,
+      "orthogonality": 7.771561172376096e-16,
+      "null_residual": 2.660978085432936e-16,
+      "off": false,
+      "fallback": false,
+      "observable_rank": 20,
+      "kcl_max": 3.5670731499161655e-13,
+      "hidden_nullity": 2
+    },
+    {
+      "event": 36,
+      "fold": 2,
+      "model": "N01-PAL",
+      "config": [
+        10.0,
+        12
+      ],
+      "port_count": 11,
+      "nullity": 22,
+      "steady_kcl": 2.2737367544323206e-13,
+      "orthogonality": 4.440892098500626e-16,
+      "null_residual": 3.954834482668533e-16,
+      "off": false,
+      "fallback": false,
+      "observable_rank": 18,
+      "kcl_max": 4.842258817748714e-13,
+      "hidden_nullity": 4
+    },
+    {
+      "event": 36,
+      "fold": 2,
+      "model": "N01-PAL-R4-fixed",
+      "config": [
+        10.0,
+        12
+      ],
+      "port_count": 11,
+      "nullity": 22,
+      "steady_kcl": 2.2737367544323206e-13,
+      "orthogonality": 4.440892098500626e-16,
+      "null_residual": 3.954834482668533e-16,
+      "off": false,
+      "fallback": false,
+      "observable_rank": 18,
+      "kcl_max": 4.842258817748714e-13,
+      "hidden_nullity": 4
+    },
+    {
+      "event": 37,
+      "fold": 2,
+      "model": "N01-PAL",
+      "config": [
+        10.0,
+        12
+      ],
+      "port_count": 11,
+      "nullity": 22,
+      "steady_kcl": 2.2737367544323206e-13,
+      "orthogonality": 4.440892098500626e-16,
+      "null_residual": 3.954834482668533e-16,
+      "off": false,
+      "fallback": false,
+      "observable_rank": 18,
+      "kcl_max": 3.422427021971627e-13,
+      "hidden_nullity": 4
+    },
+    {
+      "event": 37,
+      "fold": 2,
+      "model": "N01-PAL-R4-fixed",
+      "config": [
+        10.0,
+        12
+      ],
+      "port_count": 11,
+      "nullity": 22,
+      "steady_kcl": 2.2737367544323206e-13,
+      "orthogonality": 4.440892098500626e-16,
+      "null_residual": 3.954834482668533e-16,
+      "off": false,
+      "fallback": false,
+      "observable_rank": 18,
+      "kcl_max": 3.422427021971627e-13,
+      "hidden_nullity": 4
+    },
+    {
+      "event": 44,
+      "fold": 2,
+      "model": "N01-PAL",
+      "config": [
+        10.0,
+        12
+      ],
+      "port_count": 10,
+      "nullity": 20,
+      "steady_kcl": 2.2737367544323206e-13,
+      "orthogonality": 4.440892098500626e-16,
+      "null_residual": 3.407269546203257e-16,
+      "off": false,
+      "fallback": false,
+      "observable_rank": 18,
+      "kcl_max": 3.4172599772577567e-13,
+      "hidden_nullity": 2
+    },
+    {
+      "event": 44,
+      "fold": 2,
+      "model": "N01-PAL-R4-fixed",
+      "config": [
+        10.0,
+        12
+      ],
+      "port_count": 10,
+      "nullity": 20,
+      "steady_kcl": 2.2737367544323206e-13,
+      "orthogonality": 4.440892098500626e-16,
+      "null_residual": 3.407269546203257e-16,
+      "off": false,
+      "fallback": false,
+      "observable_rank": 18,
+      "kcl_max": 3.4172599772577567e-13,
+      "hidden_nullity": 2
+    },
+    {
+      "event": 45,
+      "fold": 2,
+      "model": "N01-PAL",
+      "config": [
+        10.0,
+        12
+      ],
+      "port_count": 10,
+      "nullity": 20,
+      "steady_kcl": 2.2737367544323206e-13,
+      "orthogonality": 4.440892098500626e-16,
+      "null_residual": 3.407269546203257e-16,
+      "off": false,
+      "fallback": false,
+      "observable_rank": 18,
+      "kcl_max": 3.4290589246704863e-13,
+      "hidden_nullity": 2
+    },
+    {
+      "event": 45,
+      "fold": 2,
+      "model": "N01-PAL-R4-fixed",
+      "config": [
+        10.0,
+        12
+      ],
+      "port_count": 10,
+      "nullity": 20,
+      "steady_kcl": 2.2737367544323206e-13,
+      "orthogonality": 4.440892098500626e-16,
+      "null_residual": 3.407269546203257e-16,
+      "off": false,
+      "fallback": false,
+      "observable_rank": 18,
+      "kcl_max": 3.4290589246704863e-13,
+      "hidden_nullity": 2
+    },
+    {
+      "event": 6,
+      "fold": 3,
+      "model": "N01-PAL",
+      "config": [
+        10.0,
+        6
+      ],
+      "port_count": 11,
+      "nullity": 22,
+      "steady_kcl": 1.1718571004216928e-13,
+      "orthogonality": 7.771561172376096e-16,
+      "null_residual": 2.3807530548188498e-16,
+      "off": false,
+      "fallback": false,
+      "observable_rank": 20,
+      "kcl_max": 3.1553218080907923e-13,
+      "hidden_nullity": 2
+    },
+    {
+      "event": 6,
+      "fold": 3,
+      "model": "N01-PAL-R4-fixed",
+      "config": [
+        10.0,
+        6
+      ],
+      "port_count": 11,
+      "nullity": 22,
+      "steady_kcl": 1.1718571004216928e-13,
+      "orthogonality": 7.771561172376096e-16,
+      "null_residual": 2.3807530548188498e-16,
+      "off": false,
+      "fallback": false,
+      "observable_rank": 20,
+      "kcl_max": 3.1553218080907923e-13,
+      "hidden_nullity": 2
+    },
+    {
+      "event": 7,
+      "fold": 3,
+      "model": "N01-PAL",
+      "config": [
+        10.0,
+        6
+      ],
+      "port_count": 11,
+      "nullity": 22,
+      "steady_kcl": 1.1718571004216928e-13,
+      "orthogonality": 7.771561172376096e-16,
+      "null_residual": 2.3807530548188498e-16,
+      "off": false,
+      "fallback": false,
+      "observable_rank": 20,
+      "kcl_max": 3.1553218080907923e-13,
+      "hidden_nullity": 2
+    },
+    {
+      "event": 7,
+      "fold": 3,
+      "model": "N01-PAL-R4-fixed",
+      "config": [
+        10.0,
+        6
+      ],
+      "port_count": 11,
+      "nullity": 22,
+      "steady_kcl": 1.1718571004216928e-13,
+      "orthogonality": 7.771561172376096e-16,
+      "null_residual": 2.3807530548188498e-16,
+      "off": false,
+      "fallback": false,
+      "observable_rank": 20,
+      "kcl_max": 3.1553218080907923e-13,
+      "hidden_nullity": 2
+    },
+    {
+      "event": 14,
+      "fold": 3,
+      "model": "N01-PAL",
+      "config": [
+        10.0,
+        6
+      ],
+      "port_count": 11,
+      "nullity": 22,
+      "steady_kcl": 1.1718571004216928e-13,
+      "orthogonality": 4.440892098500626e-16,
+      "null_residual": 3.088804776743119e-16,
+      "off": false,
+      "fallback": false,
+      "observable_rank": 20,
+      "kcl_max": 3.4576501834057003e-13,
+      "hidden_nullity": 2
+    },
+    {
+      "event": 14,
+      "fold": 3,
+      "model": "N01-PAL-R4-fixed",
+      "config": [
+        10.0,
+        6
+      ],
+      "port_count": 11,
+      "nullity": 22,
+      "steady_kcl": 1.1718571004216928e-13,
+      "orthogonality": 4.440892098500626e-16,
+      "null_residual": 3.088804776743119e-16,
+      "off": false,
+      "fallback": false,
+      "observable_rank": 20,
+      "kcl_max": 3.4576501834057003e-13,
+      "hidden_nullity": 2
+    },
+    {
+      "event": 15,
+      "fold": 3,
+      "model": "N01-PAL",
+      "config": [
+        10.0,
+        6
+      ],
+      "port_count": 11,
+      "nullity": 22,
+      "steady_kcl": 1.1718571004216928e-13,
+      "orthogonality": 4.440892098500626e-16,
+      "null_residual": 3.088804776743119e-16,
+      "off": false,
+      "fallback": false,
+      "observable_rank": 20,
+      "kcl_max": 3.198429023584247e-13,
+      "hidden_nullity": 2
+    },
+    {
+      "event": 15,
+      "fold": 3,
+      "model": "N01-PAL-R4-fixed",
+      "config": [
+        10.0,
+        6
+      ],
+      "port_count": 11,
+      "nullity": 22,
+      "steady_kcl": 1.1718571004216928e-13,
+      "orthogonality": 4.440892098500626e-16,
+      "null_residual": 3.088804776743119e-16,
+      "off": false,
+      "fallback": false,
+      "observable_rank": 20,
+      "kcl_max": 3.198429023584247e-13,
+      "hidden_nullity": 2
+    },
+    {
+      "event": 22,
+      "fold": 3,
+      "model": "N01-PAL",
+      "config": [
+        10.0,
+        6
+      ],
+      "port_count": 10,
+      "nullity": 20,
+      "steady_kcl": 1.1718571004216928e-13,
+      "orthogonality": 2.573556264539255e-16,
+      "null_residual": 2.192252582058551e-16,
+      "off": false,
+      "fallback": false,
+      "observable_rank": 18,
+      "kcl_max": 3.4466816133644055e-13,
+      "hidden_nullity": 2
+    },
+    {
+      "event": 22,
+      "fold": 3,
+      "model": "N01-PAL-R4-fixed",
+      "config": [
+        10.0,
+        6
+      ],
+      "port_count": 10,
+      "nullity": 20,
+      "steady_kcl": 1.1718571004216928e-13,
+      "orthogonality": 2.573556264539255e-16,
+      "null_residual": 2.192252582058551e-16,
+      "off": false,
+      "fallback": false,
+      "observable_rank": 18,
+      "kcl_max": 3.4466816133644055e-13,
+      "hidden_nullity": 2
+    },
+    {
+      "event": 23,
+      "fold": 3,
+      "model": "N01-PAL",
+      "config": [
+        10.0,
+        6
+      ],
+      "port_count": 10,
+      "nullity": 20,
+      "steady_kcl": 1.1718571004216928e-13,
+      "orthogonality": 2.573556264539255e-16,
+      "null_residual": 2.192252582058551e-16,
+      "off": false,
+      "fallback": false,
+      "observable_rank": 18,
+      "kcl_max": 3.198429023584247e-13,
+      "hidden_nullity": 2
+    },
+    {
+      "event": 23,
+      "fold": 3,
+      "model": "N01-PAL-R4-fixed",
+      "config": [
+        10.0,
+        6
+      ],
+      "port_count": 10,
+      "nullity": 20,
+      "steady_kcl": 1.1718571004216928e-13,
+      "orthogonality": 2.573556264539255e-16,
+      "null_residual": 2.192252582058551e-16,
+      "off": false,
+      "fallback": false,
+      "observable_rank": 18,
+      "kcl_max": 3.198429023584247e-13,
+      "hidden_nullity": 2
+    },
+    {
+      "event": 30,
+      "fold": 3,
+      "model": "N01-PAL",
+      "config": [
+        10.0,
+        6
+      ],
+      "port_count": 11,
+      "nullity": 22,
+      "steady_kcl": 2.2737367544323206e-13,
+      "orthogonality": 5.551115123125783e-16,
+      "null_residual": 2.7030042237824533e-16,
+      "off": false,
+      "fallback": false,
+      "observable_rank": 20,
+      "kcl_max": 3.9815761641994806e-13,
+      "hidden_nullity": 2
+    },
+    {
+      "event": 30,
+      "fold": 3,
+      "model": "N01-PAL-R4-fixed",
+      "config": [
+        10.0,
+        6
+      ],
+      "port_count": 11,
+      "nullity": 22,
+      "steady_kcl": 2.2737367544323206e-13,
+      "orthogonality": 5.551115123125783e-16,
+      "null_residual": 2.7030042237824533e-16,
+      "off": false,
+      "fallback": false,
+      "observable_rank": 20,
+      "kcl_max": 3.9815761641994806e-13,
+      "hidden_nullity": 2
+    },
+    {
+      "event": 31,
+      "fold": 3,
+      "model": "N01-PAL",
+      "config": [
+        10.0,
+        6
+      ],
+      "port_count": 11,
+      "nullity": 22,
+      "steady_kcl": 2.2737367544323206e-13,
+      "orthogonality": 5.551115123125783e-16,
+      "null_residual": 2.7030042237824533e-16,
+      "off": false,
+      "fallback": false,
+      "observable_rank": 20,
+      "kcl_max": 3.411345200037716e-13,
+      "hidden_nullity": 2
+    },
+    {
+      "event": 31,
+      "fold": 3,
+      "model": "N01-PAL-R4-fixed",
+      "config": [
+        10.0,
+        6
+      ],
+      "port_count": 11,
+      "nullity": 22,
+      "steady_kcl": 2.2737367544323206e-13,
+      "orthogonality": 5.551115123125783e-16,
+      "null_residual": 2.7030042237824533e-16,
+      "off": false,
+      "fallback": false,
+      "observable_rank": 20,
+      "kcl_max": 3.411345200037716e-13,
+      "hidden_nullity": 2
+    },
+    {
+      "event": 38,
+      "fold": 3,
+      "model": "N01-PAL",
+      "config": [
+        10.0,
+        6
+      ],
+      "port_count": 11,
+      "nullity": 22,
+      "steady_kcl": 2.2737367544323206e-13,
+      "orthogonality": 6.661338147750939e-16,
+      "null_residual": 2.1471418678600961e-16,
+      "off": false,
+      "fallback": false,
+      "observable_rank": 20,
+      "kcl_max": 3.4172599772577567e-13,
+      "hidden_nullity": 2
+    },
+    {
+      "event": 38,
+      "fold": 3,
+      "model": "N01-PAL-R4-fixed",
+      "config": [
+        10.0,
+        6
+      ],
+      "port_count": 11,
+      "nullity": 22,
+      "steady_kcl": 2.2737367544323206e-13,
+      "orthogonality": 6.661338147750939e-16,
+      "null_residual": 2.1471418678600961e-16,
+      "off": false,
+      "fallback": false,
+      "observable_rank": 20,
+      "kcl_max": 3.4172599772577567e-13,
+      "hidden_nullity": 2
+    },
+    {
+      "event": 39,
+      "fold": 3,
+      "model": "N01-PAL",
+      "config": [
+        10.0,
+        6
+      ],
+      "port_count": 11,
+      "nullity": 22,
+      "steady_kcl": 2.2737367544323206e-13,
+      "orthogonality": 6.661338147750939e-16,
+      "null_residual": 2.1471418678600961e-16,
+      "off": false,
+      "fallback": false,
+      "observable_rank": 20,
+      "kcl_max": 3.1336465257254453e-13,
+      "hidden_nullity": 2
+    },
+    {
+      "event": 39,
+      "fold": 3,
+      "model": "N01-PAL-R4-fixed",
+      "config": [
+        10.0,
+        6
+      ],
+      "port_count": 11,
+      "nullity": 22,
+      "steady_kcl": 2.2737367544323206e-13,
+      "orthogonality": 6.661338147750939e-16,
+      "null_residual": 2.1471418678600961e-16,
+      "off": false,
+      "fallback": false,
+      "observable_rank": 20,
+      "kcl_max": 3.1336465257254453e-13,
+      "hidden_nullity": 2
+    },
+    {
+      "event": 46,
+      "fold": 3,
+      "model": "N01-PAL",
+      "config": [
+        10.0,
+        6
+      ],
+      "port_count": 10,
+      "nullity": 20,
+      "steady_kcl": 2.2737367544323206e-13,
+      "orthogonality": 4.440892098500626e-16,
+      "null_residual": 3.407269546203257e-16,
+      "off": false,
+      "fallback": false,
+      "observable_rank": 18,
+      "kcl_max": 3.4172599772577567e-13,
+      "hidden_nullity": 2
+    },
+    {
+      "event": 46,
+      "fold": 3,
+      "model": "N01-PAL-R4-fixed",
+      "config": [
+        10.0,
+        6
+      ],
+      "port_count": 10,
+      "nullity": 20,
+      "steady_kcl": 2.2737367544323206e-13,
+      "orthogonality": 4.440892098500626e-16,
+      "null_residual": 3.407269546203257e-16,
+      "off": false,
+      "fallback": false,
+      "observable_rank": 18,
+      "kcl_max": 3.4172599772577567e-13,
+      "hidden_nullity": 2
+    },
+    {
+      "event": 47,
+      "fold": 3,
+      "model": "N01-PAL",
+      "config": [
+        10.0,
+        6
+      ],
+      "port_count": 10,
+      "nullity": 20,
+      "steady_kcl": 2.2737367544323206e-13,
+      "orthogonality": 4.440892098500626e-16,
+      "null_residual": 3.407269546203257e-16,
+      "off": false,
+      "fallback": false,
+      "observable_rank": 18,
+      "kcl_max": 3.1553218080907923e-13,
+      "hidden_nullity": 2
+    },
+    {
+      "event": 47,
+      "fold": 3,
+      "model": "N01-PAL-R4-fixed",
+      "config": [
+        10.0,
+        6
+      ],
+      "port_count": 10,
+      "nullity": 20,
+      "steady_kcl": 2.2737367544323206e-13,
+      "orthogonality": 4.440892098500626e-16,
+      "null_residual": 3.407269546203257e-16,
+      "off": false,
+      "fallback": false,
+      "observable_rank": 18,
+      "kcl_max": 3.1553218080907923e-13,
+      "hidden_nullity": 2
+    }
+  ],
+  "fallbacks": [],
+  "max_base_diff": 0.0,
+  "input_hashes": {
+    "events": "3d2a580db4e75f2100fe0cc2134b349ff9761bda463ab6672f345e35d7b58441",
+    "static": "1e77072d7dd63e58ce9c35c19607a15893ccad42176fe15fb7e941c8344d156a"
+  }
+}

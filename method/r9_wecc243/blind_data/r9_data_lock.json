@@ -1,0 +1,40 @@
+{
+  "created_utc": "2026-12-01T14:02:10Z",
+  "r9_freeze_lock_sha_lf": "2bf20b1ea2ef8f313905ba6f0c101f135fdcf6b4bdcf8077f3c54baca95d1c77",
+  "shred_frozen_sha256": "e2b3cc53c34b1c090156048cb30dbbe6e2eed568fabd43438a0d728b3b32e5ff",
+  "lbnl_noise_bank_sha256": "b49d9b9a0900f0943d34fb8b4ae5ded7a7043d90484070141d83c6682a682e0b",
+  "blind_events_file": "events_r9_wecc240_blind.npz",
+  "blind_events_sha256": "fe21f2b0a75624362c41e0a01eb58f9bc3351a347aba16afae6f555446ff26e6",
+  "n_events": 96,
+  "n_unseen_sources": 24,
+  "op_counts": {
+    "op1_0.95x": 48,
+    "op2_1.04x": 48
+  },
+  "band_summary": {
+    "Mild": {
+      "count": 24,
+      "dip_min": 0.0023,
+      "dip_median": 0.0054,
+      "dip_max": 0.0096
+    },
+    "Moderate": {
+      "count": 24,
+      "dip_min": 0.0119,
+      "dip_median": 0.0301,
+      "dip_max": 0.0603
+    },
+    "Transition": {
+      "count": 24,
+      "dip_min": 0.035,
+      "dip_median": 0.0894,
+      "dip_max": 0.1245
+    },
+    "Fault": {
+      "count": 24,
+      "dip_min": 0.1866,
+      "dip_median": 0.3717,
+      "dip_max": 0.6441
+    }
+  }
+}

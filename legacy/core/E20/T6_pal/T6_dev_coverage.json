@@ -1,0 +1,74 @@
+[
+  {
+    "cohort": "R4",
+    "grid": 14,
+    "events": 48,
+    "sources": 12,
+    "depth_min": 0.007571398675821461,
+    "depth_max": 0.054750935876129225,
+    "Mild": 22,
+    "Moderate": 26,
+    "Transition": 0,
+    "Fault": 0
+  },
+  {
+    "cohort": "R4",
+    "grid": 39,
+    "events": 48,
+    "sources": 12,
+    "depth_min": 0.005489654083021378,
+    "depth_max": 0.03243007075700066,
+    "Mild": 26,
+    "Moderate": 22,
+    "Transition": 0,
+    "Fault": 0
+  },
+  {
+    "cohort": "R4",
+    "grid": 118,
+    "events": 48,
+    "sources": 12,
+    "depth_min": 0.0017313300035770585,
+    "depth_max": 0.05021097333071178,
+    "Mild": 28,
+    "Moderate": 20,
+    "Transition": 0,
+    "Fault": 0
+  },
+  {
+    "cohort": "D_mis",
+    "grid": 14,
+    "events": 48,
+    "sources": 12,
+    "depth_min": 0.010418981460219134,
+    "depth_max": 0.07165312861013784,
+    "Mild": 16,
+    "Moderate": 32,
+    "Transition": 0,
+    "Fault": 0
+  },
+  {
+    "cohort": "D_mis",
+    "grid": 39,
+    "events": 48,
+    "sources": 12,
+    "depth_min": 0.010224257372157375,
+    "depth_max": 0.0635961927421742,
+    "Mild": 20,
+    "Moderate": 28,
+    "Transition": 0,
+    "Fault": 0
+  },
+  {
+    "cohort": "D_mis",
+    "grid": 118,
+    "events": 48,
+    "sources": 12,
+    "depth_min": 0.004700090627382636,
+    "depth_max": 0.07826879433456735,
+    "Mild": 26,
+    "Moderate": 22,
+    "Transition": 0,
+    "Fault": 0
+  }
+]

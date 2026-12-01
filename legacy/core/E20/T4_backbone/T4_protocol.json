@@ -1,0 +1,21 @@
+{
+  "version": "T4-dev-v1",
+  "created_utc": "2026-11-30T21:26:00Z",
+  "allowed_raw_data": ["E14_正则偏差诊断/第四轮统一验证/static_{14,39,118}.npz", "E14_正则偏差诊断/第四轮统一验证/events_{14,39,118}.npz"],
+  "D_mis": "authorized but optional; primary execution uses R4 only",
+  "forbidden": "R6/R7 event/results files; existing fitted full-R4 parameters in crossfit; hidden truth in model selection",
+  "outer_folds": "sorted unique source_bus index modulo 4; all conditions and amplitude/noise replicas remain together",
+  "background": "refit existing E16 calibrate_bg_loo_pmu separately in each outer training split; same existing 5-parameter coordinate grid; no full-R4 cached fit",
+  "ports": "refit E17 PMU-0.1%/0.4%-EIV ports on outer train only; R2>=0.65; existing internal unseen-source validation and refit; index-1/stability screening",
+  "node_selection": "existing E18 fixed-global single-node/top25 then greedy top12 up to10, inner train PMU LOO; >=0.5% relative improvement per addition; no source-adaptive extra search",
+  "observation": {"pre":48,"nt":128,"dt":0.02,"replicates":4,"sigma_v":0.01,"sigma_angle":0.003,"noise_seed":[20261130,20404],"loo_stations":"all for 14/39; 10 evenly spaced core PMUs for 118; predetermined static mask"},
+  "selection_metric": "event-equal held-out core PMU low-frequency voltage MSE; first12 orthonormal DCT modes, normalized by128; full-frequency/first16frames diagnostic only",
+  "C02": {"edf_grid":[8,12,18,24,32,36],"whitening":"exact quiet-mean covariance I+11T/48; coordinate scales P/Q=1, common phase=0.003 rad","direction_weight":"diagonal of transformed existing prior in right-SVD basis; strictly positive","edf36":"unregularized full-rank GLS/pseudoinverse if rank-deficient; report actual rank","baseline":"original 36-coefficient iid-noise ridge preserved; covariance-aware same-prior GLS additionally reported"},
+  "C01": {"kg":[4,8],"kt":[6,12],"residual_edf":[0,2,4,6],"orthogonalization":false,"basis":"nonconstant symmetric absolute-susceptance graph modes x DCT time modes; voltage only, angle zero","penalty":"lambda*(normalized positive graph eigenvalue + normalized temporal difference eigenvalue +1e-8); effective added df from Schur complement","base":"exact original iid-noise ridge; residual=0 or lambda=infinity directly returns original function"},
+  "C04": {"arms":["original linear network+linear devices","exact AC network+same linear ports/background"],"third_arm":"deferred; no nonlinear background implementation promised","input_coefficients":36,"max_damped_gauss_newton":5,"backtrack":[1,0.5,0.25,0.125,0.0625],"trust_voltage":[0.5,1.5],"fallback":"original linear prediction on any solver failure; never remove failed events","phase":"4 common phase modes added only after physical DAE replay; do not feed nuisance drift into devices","network":"public Ybus phasor power exact remainder plus voltage-dependent source shunt; fixed constant-power loads retained in power balance"},
+  "final_gate": "Source-cluster one-sided exact sign-flip comparison of outer core-PMU low-frequency MSE against original baseline; Holm across three conjectures, alpha0.05; no per-grid core-LOO mean degradation; if unsupported five SG protection strata including faults, deployment remains original while research candidate configuration is retained. No hidden truth decides this gate.",
+  "statistics": "source-cluster paired sign-flip p and cluster bootstrap95CI; event-level paired Wilcoxon descriptive only; no frames/noise replicas treated as independent",
+  "score_only_after_freeze": "hidden-voltage all-unmonitored/load-only MSE, peak error and physical-depth groups mild<0.02, moderate0.02..0.08, transition0.08..0.15, fault>=0.15; empty bins explicitly NA",
+  "coverage": "R4 peak depth maximum about0.055pu per T7; no deep-fault empirical validation; no new deep-development events in this scope",
+  "implementation_repairs": "Numerical or code defects may be corrected with an append-only amendment note, never by choosing settings from hidden scores."
+}

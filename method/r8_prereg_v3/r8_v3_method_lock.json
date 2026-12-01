@@ -1,0 +1,164 @@
+{
+  "schema": "E21-R8-v3-PreRegistration-Freeze",
+  "created_utc": "2026-12-01T08:48:36Z",
+  "upstream_r8_v2_freeze_sha": "3aa7cb9dbbcd885ca1a0e9870a5ca3f8a1c842bb77b05843429ba06cb14b70ec",
+  "primary_arm": {
+    "name": "3D-STGW(Port) on R4-LOO-Gated BB Backbone",
+    "applies_to": [
+      "IEEE-14",
+      "IEEE-39",
+      "IEEE-118",
+      "IEEE-39-IBR30"
+    ],
+    "hyperparameters": {
+      "lam0": 0.35,
+      "alpha_t": 18.0,
+      "alpha_disp": 4.0,
+      "eps0": 0.08,
+      "beta_theta": 0.35,
+      "z_eb": 2.0,
+      "tau_g": 0.055,
+      "delta_g": 0.025,
+      "angle_override_rho_a": 8.0,
+      "collapse_pmu_v_thresh": 0.5,
+      "collapse_base_bounds": [
+        0.2,
+        1.8
+      ]
+    }
+  },
+  "secondary_arms": [
+    {
+      "name": "3D-STGW(Full-SoftKCL-IRLS)",
+      "role": "general_non_constant_Z_secondary",
+      "hyperparameters": {
+        "lam0": 0.35,
+        "alpha_t": 18.0,
+        "mu_kcl": 50.0,
+        "lam_src": 0.12,
+        "irls_steps": 2,
+        "eps0": 0.08,
+        "z_eb": 2.0
+      }
+    },
+    {
+      "name": "Lur_e-NLPort (Local Port Nonlinear Model)",
+      "role": "offline_port_id_with_network_loo_gate",
+      "hyperparameters": {
+        "kappa_q": 12.0,
+        "kappa_v": 25.0,
+        "gamma_max": 0.65,
+        "excitation_v_thresh": 0.04,
+        "local_r2_min": 0.65
+      }
+    },
+    {
+      "name": "Hub-Weighted Q-DEIM Wave-Antinode Placement",
+      "role": "exploratory_pmu_placement_comparison",
+      "hyperparameters": {
+        "weighted": true,
+        "gen_bonus_scale": 0.35,
+        "rg_ratio": 0.6
+      }
+    }
+  ],
+  "confirmation_family": {
+    "endpoint": "log(RMSE_primary) - log(RMSE_ref), hidden buses, full-band 128 frames, source-cluster averaged",
+    "test": "one-sided paired sign-flip (alpha=0.05), per-grid Holm-Bonferroni (m=4)",
+    "hypotheses": [
+      {
+        "id": "H1a",
+        "tier": "Fault (>=0.15 pu)",
+        "claim": "3D-STGW(Port) < BB-PMU",
+        "margin": 0.0
+      },
+      {
+        "id": "H1b",
+        "tier": "Fault (>=0.15 pu)",
+        "claim": "3D-STGW(Port) < LSE-Graph",
+        "margin": 0.0
+      },
+      {
+        "id": "H1c",
+        "tier": "Fault (>=0.15 pu)",
+        "claim": "3D-STGW(Port) < GRU-SHRED(Dev-Tuned)",
+        "margin": 0.0
+      },
+      {
+        "id": "H2",
+        "tier": "Mild (<0.02 pu)",
+        "claim": "3D-STGW(Port) <= 1.01 * BB-PMU",
+        "margin": "log(1.01)"
+      }
+    ],
+    "external_baselines": [
+      "LSE-Graph (static graph Laplacian interpolation)",
+      "GRU-SHRED (Pomarico-Berizzi-Kutz arXiv:2607.00116; Williams-Zahn-Kutz Proc. R. Soc. A 2024; trained on R4 dev full-grid truth + internal val early stop)",
+      "ESN-SHRED (multi-scale leaky Echo-State SHRED, closed-form ridge decoder)"
+    ],
+    "exploratory_ibr_hypotheses": [
+      {
+        "id": "H3a",
+        "subset": "IBR30 non-collapse fault",
+        "claim": "3D-STGW(Port) < BB-PMU and < LSE-Graph"
+      },
+      {
+        "id": "H3b",
+        "subset": "IBR30 voltage collapse (>=0.9 pu)",
+        "claim": "Collapse-safe 3D-STGW(Port) < BB-PMU and < LSE-Graph"
+      },
+      {
+        "id": "H3c",
+        "subset": "IBR30 GFL/GFM local port holdout",
+        "claim": "Lur_e-NLPort improves GFL R2_V while preserving Index-1 non-singularity"
+      }
+    ]
+  },
+  "strict_exclusions": [
+    "R4",
+    "D_mis",
+    "D_deep",
+    "R6/D_blind",
+    "R7/D_strat",
+    "events_ibr39_dev",
+    "events_ibr39_r6_blind"
+  ],
+  "noise_seed_schema": "[20261221, grid_id, source_idx, slot_id, replica_id]",
+  "frozen_code_hashes": {
+    "e21_common.py": {
+      "sha256_lf": "140c5d39f45db574c3ec91330d1d9d4935054c0ed47b68154adaf79e0f7112f0",
+      "sha256_raw": "140c5d39f45db574c3ec91330d1d9d4935054c0ed47b68154adaf79e0f7112f0",
+      "bytes": 7775
+    },
+    "e21_nl_port.py": {
+      "sha256_lf": "39e7313d17e6ddc637b7ad582c382d0a3129615a5ccef8836f40e33f7e78a425",
+      "sha256_raw": "39e7313d17e6ddc637b7ad582c382d0a3129615a5ccef8836f40e33f7e78a425",
+      "bytes": 14741
+    },
+    "e21_wave3d.py": {
+      "sha256_lf": "143f0958521a341a563044d17957423ecf0feb8252cf5c2005af2ce6a6216f28",
+      "sha256_raw": "143f0958521a341a563044d17957423ecf0feb8252cf5c2005af2ce6a6216f28",
+      "bytes": 21326
+    },
+    "e21_nl_replay.py": {
+      "sha256_lf": "e7ed23a75e796a38097da9003e812779f09c50cc32bad402331c24f3d58dbe13",
+      "sha256_raw": "e7ed23a75e796a38097da9003e812779f09c50cc32bad402331c24f3d58dbe13",
+      "bytes": 26801
+    },
+    "e21_ibr30_benchmark.py": {
+      "sha256_lf": "42308981692a73aad2c90bf07c61c7be5aacd79e9c05b0e9f492bb69f64850ad",
+      "sha256_raw": "42308981692a73aad2c90bf07c61c7be5aacd79e9c05b0e9f492bb69f64850ad",
+      "bytes": 17485
+    },
+    "e21_shred_baseline.py": {
+      "sha256_lf": "467d9cead795df9770b91b2f4b1daea53de09c618230f362afcf9478dd578de3",
+      "sha256_raw": "467d9cead795df9770b91b2f4b1daea53de09c618230f362afcf9478dd578de3",
+      "bytes": 13153
+    },
+    "r8_v3_eval_template.py": {
+      "sha256_lf": "ee0834470070009eacaaa7a4c0372c142d97344457531ea9e3c8d5363be89fcc",
+      "sha256_raw": "ee0834470070009eacaaa7a4c0372c142d97344457531ea9e3c8d5363be89fcc",
+      "bytes": 4673
+    }
+  }
+}

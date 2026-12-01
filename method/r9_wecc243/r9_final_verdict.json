@@ -1,0 +1,333 @@
+{
+  "protocol_version": "R9-v1.0",
+  "locks": {
+    "r9_freeze_lock_sha_lf": "2bf20b1ea2ef8f313905ba6f0c101f135fdcf6b4bdcf8077f3c54baca95d1c77",
+    "shred_frozen_sha256": "e2b3cc53c34b1c090156048cb30dbbe6e2eed568fabd43438a0d728b3b32e5ff",
+    "lbnl_noise_bank_sha256": "b49d9b9a0900f0943d34fb8b4ae5ded7a7043d90484070141d83c6682a682e0b",
+    "r9_data_lock_sha_lf": "eaf8219aa49899d7e3580dc82892fbd47e12b16e644a94123ea7470ad8cb3be3",
+    "r9_pred_lock_sha_lf": "fef92af3451b6d4c5e9044b0f0fea0a9da96f29638269b7b3cf33a3dc2b7e61a",
+    "step4_script_sha_lf": "73a7bc8d0fa694bee88440e3f9ce3f66a7a7bd839668aa2b5aa9c9408fd5fb02"
+  },
+  "primary_lbnl_scaled": {
+    "by_band": {
+      "Mild": {
+        "n": 24,
+        "pooled": {
+          "bb": 0.0005345483223508903,
+          "lse": 0.007008966491946545,
+          "port": 0.0005345483223508903,
+          "full": 0.0005345483223508903,
+          "gru": 0.0009750853750926885,
+          "esn": 0.002026765917265043
+        },
+        "port_vs_bb_pooled_pct": 0.0,
+        "port_vs_lse_pooled_pct": -92.37,
+        "port_vs_gru_pooled_pct": -45.18,
+        "port_vs_esn_pooled_pct": -73.63,
+        "full_vs_port_diff_pu": 0.0,
+        "gated_off_rate": 1.0,
+        "fallback_rate": 0.0
+      },
+      "Moderate": {
+        "n": 24,
+        "pooled": {
+          "bb": 0.0011834606959351325,
+          "lse": 0.007021546967196831,
+          "port": 0.0011834606959351325,
+          "full": 0.0011834606959351325,
+          "gru": 0.0014257059770378016,
+          "esn": 0.002258328391754638
+        },
+        "port_vs_bb_pooled_pct": 0.0,
+        "port_vs_lse_pooled_pct": -83.15,
+        "port_vs_gru_pooled_pct": -16.99,
+        "port_vs_esn_pooled_pct": -47.6,
+        "full_vs_port_diff_pu": 0.0,
+        "gated_off_rate": 1.0,
+        "fallback_rate": 0.0
+      },
+      "Transition": {
+        "n": 24,
+        "pooled": {
+          "bb": 0.0032853133240309616,
+          "lse": 0.007234565637724577,
+          "port": 0.0032146037961443908,
+          "full": 0.003213999754254011,
+          "gru": 0.00323602713921379,
+          "esn": 0.003647856414893068
+        },
+        "port_vs_bb_pooled_pct": -2.15,
+        "port_vs_lse_pooled_pct": -55.57,
+        "port_vs_gru_pooled_pct": -0.66,
+        "port_vs_esn_pooled_pct": -11.88,
+        "full_vs_port_diff_pu": -1e-06,
+        "gated_off_rate": 0.469,
+        "fallback_rate": 0.0
+      },
+      "Fault": {
+        "n": 24,
+        "pooled": {
+          "bb": 0.013018791668041247,
+          "lse": 0.010176513956944093,
+          "port": 0.010695665889255804,
+          "full": 0.01087415368182614,
+          "gru": 0.010918348264136695,
+          "esn": 0.01075993863230027
+        },
+        "port_vs_bb_pooled_pct": -17.84,
+        "port_vs_lse_pooled_pct": 5.1,
+        "port_vs_gru_pooled_pct": -2.04,
+        "port_vs_esn_pooled_pct": -0.6,
+        "full_vs_port_diff_pu": 0.000178,
+        "gated_off_rate": 0.0,
+        "fallback_rate": 0.0
+      }
+    },
+    "primary_holm_m4": [
+      {
+        "id": "H1a_Fault_vs_BB",
+        "band": "Fault",
+        "n_sources": 24,
+        "geom_pct": -25.35,
+        "ci95_lo": -33.4,
+        "ci95_hi": -17.11,
+        "p_raw": 9.999950000249999e-06,
+        "p_holm": 2.9999850000749997e-05,
+        "pass": true
+      },
+      {
+        "id": "H1b_Fault_vs_LSE",
+        "band": "Fault",
+        "n_sources": 24,
+        "geom_pct": -14.21,
+        "ci95_lo": -27.35,
+        "ci95_hi": 0.43,
+        "p_raw": 0.04175979120104399,
+        "p_holm": 0.04175979120104399,
+        "pass": true
+      },
+      {
+        "id": "H1c_Fault_vs_GRU",
+        "band": "Fault",
+        "n_sources": 24,
+        "geom_pct": -15.9,
+        "ci95_lo": -28.02,
+        "ci95_hi": -2.83,
+        "p_raw": 0.017349913250433748,
+        "p_holm": 0.034699826500867496,
+        "pass": true
+      },
+      {
+        "id": "H2_Mild_NonInf",
+        "band": "Mild",
+        "n_sources": 24,
+        "geom_pct": 0.0,
+        "ci95_lo": 0.0,
+        "ci95_hi": 0.0,
+        "p_raw": 4.9999750001249995e-06,
+        "p_holm": 1.9999900000499998e-05,
+        "pass": true
+      }
+    ],
+    "primary_pass_count": "4/4"
+  },
+  "secondary_gaussian_ctrl": {
+    "by_band": {
+      "Mild": {
+        "n": 24,
+        "pooled": {
+          "bb": 0.0003547737993471629,
+          "lse": 0.0070689095658732085,
+          "port": 0.00035478900039251707,
+          "full": 0.00035478900039251707,
+          "gru": 0.0008364083925693769,
+          "esn": 0.002497738306337836
+        },
+        "port_vs_bb_pooled_pct": 0.0,
+        "port_vs_lse_pooled_pct": -94.98,
+        "port_vs_gru_pooled_pct": -57.58,
+        "port_vs_esn_pooled_pct": -85.8,
+        "full_vs_port_diff_pu": 0.0,
+        "gated_off_rate": 0.979,
+        "fallback_rate": 0.0
+      },
+      "Moderate": {
+        "n": 24,
+        "pooled": {
+          "bb": 0.0010973856524132933,
+          "lse": 0.007103299755778326,
+          "port": 0.001098351916849969,
+          "full": 0.001098351916849969,
+          "gru": 0.0013499576937367546,
+          "esn": 0.002705671180073506
+        },
+        "port_vs_bb_pooled_pct": 0.09,
+        "port_vs_lse_pooled_pct": -84.54,
+        "port_vs_gru_pooled_pct": -18.64,
+        "port_vs_esn_pooled_pct": -59.41,
+        "full_vs_port_diff_pu": 0.0,
+        "gated_off_rate": 0.979,
+        "fallback_rate": 0.0
+      },
+      "Transition": {
+        "n": 24,
+        "pooled": {
+          "bb": 0.003260257265329745,
+          "lse": 0.007303891267321349,
+          "port": 0.0031749957115915265,
+          "full": 0.0031749957115915265,
+          "gru": 0.0030836098705323803,
+          "esn": 0.003926087537187966
+        },
+        "port_vs_bb_pooled_pct": -2.62,
+        "port_vs_lse_pooled_pct": -56.53,
+        "port_vs_gru_pooled_pct": 2.96,
+        "port_vs_esn_pooled_pct": -19.13,
+        "full_vs_port_diff_pu": 0.0,
+        "gated_off_rate": 0.427,
+        "fallback_rate": 0.0
+      },
+      "Fault": {
+        "n": 24,
+        "pooled": {
+          "bb": 0.013037986693025756,
+          "lse": 0.010217519658664605,
+          "port": 0.010553334494359351,
+          "full": 0.010553334494359351,
+          "gru": 0.010862185771941705,
+          "esn": 0.010849833320970477
+        },
+        "port_vs_bb_pooled_pct": -19.06,
+        "port_vs_lse_pooled_pct": 3.29,
+        "port_vs_gru_pooled_pct": -2.84,
+        "port_vs_esn_pooled_pct": -2.73,
+        "full_vs_port_diff_pu": 0.0,
+        "gated_off_rate": 0.0,
+        "fallback_rate": 0.0
+      }
+    },
+    "primary_holm_m4": [
+      {
+        "id": "H1a_Fault_vs_BB",
+        "band": "Fault",
+        "n_sources": 24,
+        "geom_pct": -27.92,
+        "ci95_lo": -36.31,
+        "ci95_hi": -19.22,
+        "p_raw": 4.9999750001249995e-06,
+        "p_holm": 1.9999900000499998e-05,
+        "pass": true
+      },
+      {
+        "id": "H1b_Fault_vs_LSE",
+        "band": "Fault",
+        "n_sources": 24,
+        "geom_pct": -17.41,
+        "ci95_lo": -30.87,
+        "ci95_hi": -2.34,
+        "p_raw": 0.022544887275563624,
+        "p_holm": 0.023929880350598245,
+        "pass": true
+      },
+      {
+        "id": "H1c_Fault_vs_GRU",
+        "band": "Fault",
+        "n_sources": 24,
+        "geom_pct": -18.2,
+        "ci95_lo": -30.77,
+        "ci95_hi": -4.49,
+        "p_raw": 0.011964940175299123,
+        "p_holm": 0.023929880350598245,
+        "pass": true
+      },
+      {
+        "id": "H2_Mild_NonInf",
+        "band": "Mild",
+        "n_sources": 24,
+        "geom_pct": 0.01,
+        "ci95_lo": -0.0,
+        "ci95_hi": 0.04,
+        "p_raw": 4.9999750001249995e-06,
+        "p_holm": 1.9999900000499998e-05,
+        "pass": true
+      }
+    ],
+    "primary_pass_count": "4/4"
+  },
+  "secondary_lbnl_native": {
+    "by_band": {
+      "Mild": {
+        "n": 24,
+        "pooled": {
+          "bb": 0.00018187855642918415,
+          "lse": 0.00011143833775785714,
+          "port": 0.00018187855642918415,
+          "full": 0.00018187855642918415,
+          "gru": 0.00032559735708476584,
+          "esn": 0.0008681888723862584
+        },
+        "port_vs_bb_pooled_pct": 0.0,
+        "port_vs_lse_pooled_pct": 63.21,
+        "port_vs_gru_pooled_pct": -44.14,
+        "port_vs_esn_pooled_pct": -79.05,
+        "full_vs_port_diff_pu": 0.0,
+        "gated_off_rate": 1.0,
+        "fallback_rate": 0.0
+      },
+      "Moderate": {
+        "n": 24,
+        "pooled": {
+          "bb": 0.001051766552864913,
+          "lse": 0.0005978457777442882,
+          "port": 0.001051766552864913,
+          "full": 0.001051766552864913,
+          "gru": 0.0011369797461070837,
+          "esn": 0.0014237254400540462
+        },
+        "port_vs_bb_pooled_pct": 0.0,
+        "port_vs_lse_pooled_pct": 75.93,
+        "port_vs_gru_pooled_pct": -7.49,
+        "port_vs_esn_pooled_pct": -26.13,
+        "full_vs_port_diff_pu": 0.0,
+        "gated_off_rate": 1.0,
+        "fallback_rate": 0.0
+      },
+      "Transition": {
+        "n": 24,
+        "pooled": {
+          "bb": 0.0032480145445899925,
+          "lse": 0.001836188014847714,
+          "port": 0.0032480145445899925,
+          "full": 0.0032480145445899925,
+          "gru": 0.0029509539343572674,
+          "esn": 0.0031880089572811467
+        },
+        "port_vs_bb_pooled_pct": 0.0,
+        "port_vs_lse_pooled_pct": 76.89,
+        "port_vs_gru_pooled_pct": 10.07,
+        "port_vs_esn_pooled_pct": 1.88,
+        "full_vs_port_diff_pu": 0.0,
+        "gated_off_rate": 1.0,
+        "fallback_rate": 0.0
+      },
+      "Fault": {
+        "n": 24,
+        "pooled": {
+          "bb": 0.013026164718835975,
+          "lse": 0.007369482086468291,
+          "port": 0.011416513657762063,
+          "full": 0.011416513657762063,
+          "gru": 0.010763456528940937,
+          "esn": 0.010430606751881177
+        },
+        "port_vs_bb_pooled_pct": -12.36,
+        "port_vs_lse_pooled_pct": 54.92,
+        "port_vs_gru_pooled_pct": 6.07,
+        "port_vs_esn_pooled_pct": 9.45,
+        "full_vs_port_diff_pu": 0.0,
+        "gated_off_rate": 0.375,
+        "fallback_rate": 0.0
+      }
+    }
+  }
+}

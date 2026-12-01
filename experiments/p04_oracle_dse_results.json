@@ -1,0 +1,130 @@
+{
+  "experiment": "P0-4 Model-Known Oracle DSE (Exact 220-State ANDES IEEE 39 KF-UI & Exact MAP/RTS-UI Smoother)",
+  "strictly_exploratory_dev_only": true,
+  "blind_data_touched": false,
+  "observability_audit": {
+    "n_states": 220,
+    "n_pmus": 10,
+    "horizon_steps": 25,
+    "sv_max": 311.4543,
+    "sv_min": 0.0,
+    "cond_number": 3.1145431981204144e+20,
+    "n_sv_above_1e_3": 38,
+    "n_sv_above_1e_6": 90
+  },
+  "oracle_map_rts_by_q_u": {
+    "0.05": {
+      "Mild": 0.001939,
+      "Moderate": 0.004062,
+      "Transition": 0.016547,
+      "Fault": 0.035418
+    },
+    "0.15": {
+      "Mild": 0.002098,
+      "Moderate": 0.003705,
+      "Transition": 0.015845,
+      "Fault": 0.036583
+    },
+    "0.5": {
+      "Mild": 0.002534,
+      "Moderate": 0.004021,
+      "Transition": 0.015858,
+      "Fault": 0.038092
+    },
+    "1.5": {
+      "Mild": 0.003176,
+      "Moderate": 0.004509,
+      "Transition": 0.015972,
+      "Fault": 0.038255
+    },
+    "5.0": {
+      "Mild": 0.00428,
+      "Moderate": 0.005448,
+      "Transition": 0.016245,
+      "Fault": 0.038391
+    },
+    "15.0": {
+      "Mild": 0.005308,
+      "Moderate": 0.007084,
+      "Transition": 0.016542,
+      "Fault": 0.038656
+    }
+  },
+  "oracle_causal_kf_by_q_u": {
+    "0.15": {
+      "Mild": 0.002465,
+      "Moderate": 0.004204,
+      "Transition": 0.018012,
+      "Fault": 0.042747
+    },
+    "0.5": {
+      "Mild": 0.002972,
+      "Moderate": 0.004209,
+      "Transition": 0.012931,
+      "Fault": 0.037955
+    },
+    "2.5": {
+      "Mild": 0.004973,
+      "Moderate": 0.005672,
+      "Transition": 0.006893,
+      "Fault": 0.021424
+    },
+    "6.0": {
+      "Mild": 0.00676,
+      "Moderate": 0.008328,
+      "Transition": 0.007819,
+      "Fault": 0.015719
+    }
+  },
+  "best_tier_comparison": {
+    "Mild": {
+      "n": 20,
+      "bb_rms": 0.00195,
+      "lse_rms": 0.00433,
+      "proposed_rms": 0.00193,
+      "oracle_kf_ui_rms": 0.002465,
+      "oracle_kf_best_q": 0.15,
+      "oracle_rts_ui_rms": 0.001939,
+      "oracle_rts_best_q": 0.05,
+      "proposed_vs_kf_pct": -21.7,
+      "proposed_vs_rts_pct": -0.5
+    },
+    "Moderate": {
+      "n": 28,
+      "bb_rms": 0.00223,
+      "lse_rms": 0.00475,
+      "proposed_rms": 0.0022,
+      "oracle_kf_ui_rms": 0.004204,
+      "oracle_kf_best_q": 0.15,
+      "oracle_rts_ui_rms": 0.003705,
+      "oracle_rts_best_q": 0.15,
+      "proposed_vs_kf_pct": -47.7,
+      "proposed_vs_rts_pct": -40.6
+    },
+    "Transition": {
+      "n": 6,
+      "bb_rms": 0.00795,
+      "lse_rms": 0.00912,
+      "proposed_rms": 0.00705,
+      "oracle_kf_ui_rms": 0.006893,
+      "oracle_kf_best_q": 2.5,
+      "oracle_rts_ui_rms": 0.015845,
+      "oracle_rts_best_q": 0.15,
+      "proposed_vs_kf_pct": 2.3,
+      "proposed_vs_rts_pct": -55.5
+    },
+    "Fault": {
+      "n": 18,
+      "bb_rms": 0.0161,
+      "lse_rms": 0.01534,
+      "proposed_rms": 0.01184,
+      "oracle_kf_ui_rms": 0.015719,
+      "oracle_kf_best_q": 6.0,
+      "oracle_rts_ui_rms": 0.035418,
+      "oracle_rts_best_q": 0.05,
+      "proposed_vs_kf_pct": -24.7,
+      "proposed_vs_rts_pct": -66.6
+    }
+  },
+  "elapsed_sec": 54.34
+}

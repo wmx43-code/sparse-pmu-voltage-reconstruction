@@ -1,0 +1,38 @@
+[
+  {
+    "grid": 14,
+    "n_events": 48,
+    "n_sources": 12,
+    "depth_min": 0.007571398675821461,
+    "depth_median": 0.021000356313227497,
+    "depth_max": 0.054750935876129225,
+    "mild": 22,
+    "moderate": 26,
+    "transition": 0,
+    "fault": 0
+  },
+  {
+    "grid": 39,
+    "n_events": 48,
+    "n_sources": 12,
+    "depth_min": 0.005489654083021378,
+    "depth_median": 0.01293399103191406,
+    "depth_max": 0.03243007075700066,
+    "mild": 26,
+    "moderate": 22,
+    "transition": 0,
+    "fault": 0
+  },
+  {
+    "grid": 118,
+    "n_events": 48,
+    "n_sources": 12,
+    "depth_min": 0.0017313300035770585,
+    "depth_median": 0.017623149105751967,
+    "depth_max": 0.05021097333071178,
+    "mild": 28,
+    "moderate": 20,
+    "transition": 0,
+    "fault": 0
+  }
+]

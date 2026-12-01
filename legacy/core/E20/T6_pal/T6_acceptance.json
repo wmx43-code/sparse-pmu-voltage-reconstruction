@@ -1,0 +1,85 @@
+{
+  "passed": true,
+  "utc": "2026-11-30T23:28:25Z",
+  "freeze_sha": "4a081cde1ac015da3e8153e8dcbe92711b9a56abcc4d272e698d202551f25b71",
+  "checks": [
+    {
+      "cohort": "R4",
+      "grid": 14,
+      "events": 48,
+      "holds": 4,
+      "replicas": 4,
+      "active": 48,
+      "fallbacks": 0,
+      "source_isolated": true,
+      "selected_visible_only": true,
+      "off_exact": true
+    },
+    {
+      "cohort": "R4",
+      "grid": 39,
+      "events": 48,
+      "holds": 10,
+      "replicas": 4,
+      "active": 48,
+      "fallbacks": 0,
+      "source_isolated": true,
+      "selected_visible_only": true,
+      "off_exact": true
+    },
+    {
+      "cohort": "R4",
+      "grid": 118,
+      "events": 48,
+      "holds": 10,
+      "replicas": 4,
+      "active": 96,
+      "fallbacks": 0,
+      "source_isolated": true,
+      "selected_visible_only": true,
+      "off_exact": true
+    },
+    {
+      "cohort": "D_mis",
+      "grid": 14,
+      "events": 48,
+      "holds": 4,
+      "replicas": 4,
+      "active": 72,
+      "fallbacks": 0,
+      "source_isolated": true,
+      "selected_visible_only": true,
+      "off_exact": true
+    },
+    {
+      "cohort": "D_mis",
+      "grid": 39,
+      "events": 48,
+      "holds": 10,
+      "replicas": 4,
+      "active": 36,
+      "fallbacks": 0,
+      "source_isolated": true,
+      "selected_visible_only": true,
+      "off_exact": true
+    },
+    {
+      "cohort": "D_mis",
+      "grid": 118,
+      "events": 48,
+      "holds": 10,
+      "replicas": 4,
+      "active": 96,
+      "fallbacks": 0,
+      "source_isolated": true,
+      "selected_visible_only": true,
+      "off_exact": true
+    }
+  ],
+  "old_integrity": {
+    "snapshot_files": 710,
+    "old_dependency_files": 34,
+    "unchanged": true
+  },
+  "report_sha": "ce4daa35e9a69bc7ca05cad19c3f7e261693bae3b6d463c995e693edbafc2710"
+}

@@ -1,0 +1,1109 @@
+{
+  "last_event": 30,
+  "records": [
+    {
+      "fallback": false,
+      "reason": "",
+      "gn_steps": 2,
+      "accepted_steps": 2,
+      "objectives": [
+        1075.7031527456681,
+        1051.4804423267472,
+        1051.4804399124391
+      ],
+      "iteration_audits": [
+        {
+          "algebraic_discrete_residual": 1.2184799398818776e-08,
+          "max_newton": 3,
+          "scaled_gy_condition_samples": [
+            67.93390002662352,
+            68.18248153096371,
+            69.0303721584375
+          ],
+          "scaled_gy_smin": 0.02253485770979971
+        },
+        {
+          "algebraic_discrete_residual": 1.2390430093826149e-08,
+          "max_newton": 3,
+          "scaled_gy_condition_samples": [
+            67.93390002662352,
+            68.18587627083454,
+            68.99839020583347
+          ],
+          "scaled_gy_smin": 0.022544466669740658
+        },
+        {
+          "algebraic_discrete_residual": 1.2440993370373654e-08,
+          "max_newton": 3,
+          "scaled_gy_condition_samples": [
+            67.93390002662352,
+            68.18585351634117,
+            68.99821176228939
+          ],
+          "scaled_gy_smin": 0.022544520211078313
+        }
+      ],
+      "algebraic_discrete_residual": 1.2440993370373654e-08,
+      "max_newton": 3,
+      "scaled_gy_condition_samples": [
+        67.93390002662352,
+        68.18585351634117,
+        68.99821176228939
+      ],
+      "scaled_gy_smin": 0.022544520211078313,
+      "local_edf": 35.39174746640568,
+      "local_noise_rms": 0.0020755154115344094,
+      "coefficient_norm": 0.4808794417730386,
+      "grid": 14,
+      "event": 0,
+      "fold": 0,
+      "source": 1,
+      "replica": 0,
+      "hold": -1
+    },
+    {
+      "fallback": false,
+      "reason": "",
+      "gn_steps": 2,
+      "accepted_steps": 2,
+      "objectives": [
+        790.5177473119719,
+        757.4767004647149,
+        757.4766788105404
+      ],
+      "iteration_audits": [
+        {
+          "algebraic_discrete_residual": 1.6852216036815533e-08,
+          "max_newton": 3,
+          "scaled_gy_condition_samples": [
+            67.93390002662352,
+            67.96182682487843,
+            68.40950593408208
+          ],
+          "scaled_gy_smin": 0.02272285403118685
+        },
+        {
+          "algebraic_discrete_residual": 4.998464749744747e-14,
+          "max_newton": 3,
+          "scaled_gy_condition_samples": [
+            67.93390002662352,
+            67.97553643685913,
+            68.3989505402758
+          ],
+          "scaled_gy_smin": 0.022726073394313213
+        },
+        {
+          "algebraic_discrete_residual": 5.056943904423184e-14,
+          "max_newton": 3,
+          "scaled_gy_condition_samples": [
+            67.93390002662352,
+            67.97564059822322,
+            68.39896399752507
+          ],
+          "scaled_gy_smin": 0.022726068040883365
+        }
+      ],
+      "algebraic_discrete_residual": 5.056943904423184e-14,
+      "max_newton": 3,
+      "scaled_gy_condition_samples": [
+        67.93390002662352,
+        67.97564059822322,
+        68.39896399752507
+      ],
+      "scaled_gy_smin": 0.022726068040883365,
+      "local_edf": 34.68751025593091,
+      "local_noise_rms": 0.0026380936068213247,
+      "coefficient_norm": 0.7989484222819274,
+      "grid": 14,
+      "event": 0,
+      "fold": 0,
+      "source": 1,
+      "replica": 0,
+      "hold": 3
+    },
+    {
+      "fallback": false,
+      "reason": "",
+      "gn_steps": 2,
+      "accepted_steps": 2,
+      "objectives": [
+        1366.2878970034633,
+        1030.0977405651936,
+        1030.0977198892658
+      ],
+      "iteration_audits": [
+        {
+          "algebraic_discrete_residual": 3.591449376392705e-13,
+          "max_newton": 3,
+          "scaled_gy_condition_samples": [
+            69.68542175635643,
+            69.32145881165424,
+            69.59937052034658
+          ],
+          "scaled_gy_smin": 0.02229385385978323
+        },
+        {
+          "algebraic_discrete_residual": 4.0433268170235454e-13,
+          "max_newton": 3,
+          "scaled_gy_condition_samples": [
+            69.68542175635643,
+            69.31990228085594,
+            69.59562096440077
+          ],
+          "scaled_gy_smin": 0.02229385385978323
+        },
+        {
+          "algebraic_discrete_residual": 4.048774119788656e-13,
+          "max_newton": 3,
+          "scaled_gy_condition_samples": [
+            69.68542175635643,
+            69.31998681468626,
+            69.59572164106613
+          ],
+          "scaled_gy_smin": 0.02229385385978323
+        }
+      ],
+      "algebraic_discrete_residual": 4.048774119788656e-13,
+      "max_newton": 3,
+      "scaled_gy_condition_samples": [
+        69.68542175635643,
+        69.31998681468626,
+        69.59572164106613
+      ],
+      "scaled_gy_smin": 0.02229385385978323,
+      "local_edf": 35.399055381301494,
+      "local_noise_rms": 0.002075045167253318,
+      "coefficient_norm": 0.5556396376176477,
+      "grid": 14,
+      "event": 24,
+      "fold": 0,
+      "source": 1,
+      "replica": 0,
+      "hold": -1
+    },
+    {
+      "fallback": false,
+      "reason": "",
+      "gn_steps": 3,
+      "accepted_steps": 3,
+      "objectives": [
+        785.676565850944,
+        753.2702532166417,
+        753.270068812708,
+        753.2700687344741
+      ],
+      "iteration_audits": [
+        {
+          "algebraic_discrete_residual": 1.270706630196461e-13,
+          "max_newton": 3,
+          "scaled_gy_condition_samples": [
+            69.68542175635643,
+            69.48645374045743,
+            69.5387376993394
+          ],
+          "scaled_gy_smin": 0.02229385385978323
+        },
+        {
+          "algebraic_discrete_residual": 1.583085875930812e-13,
+          "max_newton": 3,
+          "scaled_gy_condition_samples": [
+            69.68542175635643,
+            69.49780417432937,
+            69.65479091551998
+          ],
+          "scaled_gy_smin": 0.02229385385978323
+        },
+        {
+          "algebraic_discrete_residual": 1.5341634213017485e-13,
+          "max_newton": 3,
+          "scaled_gy_condition_samples": [
+            69.68542175635643,
+            69.49769125535616,
+            69.65481194224526
+          ],
+          "scaled_gy_smin": 0.02229385385978323
+        },
+        {
+          "algebraic_discrete_residual": 1.4801159430033461e-13,
+          "max_newton": 3,
+          "scaled_gy_condition_samples": [
+            69.68542175635643,
+            69.49770629825397,
+            69.65485068101289
+          ],
+          "scaled_gy_smin": 0.02229385385978323
+        }
+      ],
+      "algebraic_discrete_residual": 1.4801159430033461e-13,
+      "max_newton": 3,
+      "scaled_gy_condition_samples": [
+        69.68542175635643,
+        69.49770629825397,
+        69.65485068101289
+      ],
+      "scaled_gy_smin": 0.02229385385978323,
+      "local_edf": 34.69943900967574,
+      "local_noise_rms": 0.002640750171875206,
+      "coefficient_norm": 1.2420133497107608,
+      "grid": 14,
+      "event": 24,
+      "fold": 0,
+      "source": 1,
+      "replica": 0,
+      "hold": 3
+    },
+    {
+      "fallback": false,
+      "reason": "",
+      "gn_steps": 2,
+      "accepted_steps": 2,
+      "objectives": [
+        1100.5885605876672,
+        1081.0024728634341,
+        1081.002470164918
+      ],
+      "iteration_audits": [
+        {
+          "algebraic_discrete_residual": 3.171855139649793e-14,
+          "max_newton": 3,
+          "scaled_gy_condition_samples": [
+            54.17253444361669,
+            54.08887573199512,
+            54.319711046230275
+          ],
+          "scaled_gy_smin": 0.028565295425867922
+        },
+        {
+          "algebraic_discrete_residual": 3.4026763611610944e-14,
+          "max_newton": 3,
+          "scaled_gy_condition_samples": [
+            54.17253444361669,
+            54.09270842909168,
+            54.31277039783003
+          ],
+          "scaled_gy_smin": 0.028568755097890804
+        },
+        {
+          "algebraic_discrete_residual": 3.61711528784614e-14,
+          "max_newton": 3,
+          "scaled_gy_condition_samples": [
+            54.17253444361669,
+            54.09274436841742,
+            54.312668851805334
+          ],
+          "scaled_gy_smin": 0.028568807121683238
+        }
+      ],
+      "algebraic_discrete_residual": 3.61711528784614e-14,
+      "max_newton": 3,
+      "scaled_gy_condition_samples": [
+        54.17253444361669,
+        54.09274436841742,
+        54.312668851805334
+      ],
+      "scaled_gy_smin": 0.028568807121683238,
+      "local_edf": 35.19147612907708,
+      "local_noise_rms": 0.001965927820252028,
+      "coefficient_norm": 1.2548221092035756,
+      "grid": 14,
+      "event": 2,
+      "fold": 1,
+      "source": 2,
+      "replica": 0,
+      "hold": -1
+    },
+    {
+      "fallback": false,
+      "reason": "",
+      "gn_steps": 2,
+      "accepted_steps": 2,
+      "objectives": [
+        807.7829165443547,
+        787.9229854656245,
+        787.9229792429655
+      ],
+      "iteration_audits": [
+        {
+          "algebraic_discrete_residual": 7.006793509875368e-09,
+          "max_newton": 3,
+          "scaled_gy_condition_samples": [
+            54.17253444361669,
+            53.912888940481004,
+            54.47529375213498
+          ],
+          "scaled_gy_smin": 0.02848988715289766
+        },
+        {
+          "algebraic_discrete_residual": 6.61273170585435e-09,
+          "max_newton": 3,
+          "scaled_gy_condition_samples": [
+            54.17253444361669,
+            53.915117324338084,
+            54.474514276977914
+          ],
+          "scaled_gy_smin": 0.028490384905451666
+        },
+        {
+          "algebraic_discrete_residual": 6.623997237384989e-09,
+          "max_newton": 3,
+          "scaled_gy_condition_samples": [
+            54.17253444361669,
+            53.91516728216311,
+            54.47470879122232
+          ],
+          "scaled_gy_smin": 0.028490274779497504
+        }
+      ],
+      "algebraic_discrete_residual": 6.623997237384989e-09,
+      "max_newton": 3,
+      "scaled_gy_condition_samples": [
+        54.17253444361669,
+        53.91516728216311,
+        54.47470879122232
+      ],
+      "scaled_gy_smin": 0.028490274779497504,
+      "local_edf": 34.40542628693868,
+      "local_noise_rms": 0.0024778626188651674,
+      "coefficient_norm": 1.087287472527873,
+      "grid": 14,
+      "event": 2,
+      "fold": 1,
+      "source": 2,
+      "replica": 0,
+      "hold": 3
+    },
+    {
+      "fallback": false,
+      "reason": "",
+      "gn_steps": 2,
+      "accepted_steps": 2,
+      "objectives": [
+        1013.5277290668153,
+        994.942029057402,
+        994.942028654343
+      ],
+      "iteration_audits": [
+        {
+          "algebraic_discrete_residual": 1.368457870425891e-08,
+          "max_newton": 3,
+          "scaled_gy_condition_samples": [
+            54.76042283930701,
+            54.33767265457122,
+            54.88824499966914
+          ],
+          "scaled_gy_smin": 0.028274079910613783
+        },
+        {
+          "algebraic_discrete_residual": 1.4960305626905354e-08,
+          "max_newton": 3,
+          "scaled_gy_condition_samples": [
+            54.76042283930701,
+            54.337718362982486,
+            54.88889768177981
+          ],
+          "scaled_gy_smin": 0.028273764491823172
+        },
+        {
+          "algebraic_discrete_residual": 1.4986071302847993e-08,
+          "max_newton": 3,
+          "scaled_gy_condition_samples": [
+            54.76042283930701,
+            54.33768791435694,
+            54.888920604562934
+          ],
+          "scaled_gy_smin": 0.028273753504006387
+        }
+      ],
+      "algebraic_discrete_residual": 1.4986071302847993e-08,
+      "max_newton": 3,
+      "scaled_gy_condition_samples": [
+        54.76042283930701,
+        54.33768791435694,
+        54.888920604562934
+      ],
+      "scaled_gy_smin": 0.028273753504006387,
+      "local_edf": 35.204318018969644,
+      "local_noise_rms": 0.001963612926952094,
+      "coefficient_norm": 1.054877687566859,
+      "grid": 14,
+      "event": 26,
+      "fold": 1,
+      "source": 2,
+      "replica": 0,
+      "hold": -1
+    },
+    {
+      "fallback": false,
+      "reason": "",
+      "gn_steps": 2,
+      "accepted_steps": 2,
+      "objectives": [
+        733.1695669963559,
+        731.6468037930214,
+        731.6467989551571
+      ],
+      "iteration_audits": [
+        {
+          "algebraic_discrete_residual": 2.710333441173821e-13,
+          "max_newton": 3,
+          "scaled_gy_condition_samples": [
+            54.76042283930701,
+            54.438998502108454,
+            54.74960677827008
+          ],
+          "scaled_gy_smin": 0.028335101157758714
+        },
+        {
+          "algebraic_discrete_residual": 2.7175459330724386e-13,
+          "max_newton": 3,
+          "scaled_gy_condition_samples": [
+            54.76042283930701,
+            54.43211678357967,
+            54.77161614499175
+          ],
+          "scaled_gy_smin": 0.028325537398816387
+        },
+        {
+          "algebraic_discrete_residual": 2.7069940900122363e-13,
+          "max_newton": 3,
+          "scaled_gy_condition_samples": [
+            54.76042283930701,
+            54.432020826558215,
+            54.771877004843525
+          ],
+          "scaled_gy_smin": 0.028325404285082623
+        }
+      ],
+      "algebraic_discrete_residual": 2.7069940900122363e-13,
+      "max_newton": 3,
+      "scaled_gy_condition_samples": [
+        54.76042283930701,
+        54.432020826558215,
+        54.771877004843525
+      ],
+      "scaled_gy_smin": 0.028325404285082623,
+      "local_edf": 34.425729165027064,
+      "local_noise_rms": 0.00247422605971422,
+      "coefficient_norm": 1.3526301437578305,
+      "grid": 14,
+      "event": 26,
+      "fold": 1,
+      "source": 2,
+      "replica": 0,
+      "hold": 3
+    },
+    {
+      "fallback": false,
+      "reason": "",
+      "gn_steps": 2,
+      "accepted_steps": 2,
+      "objectives": [
+        2301.471190541435,
+        994.6443354062452,
+        994.6443195144004
+      ],
+      "iteration_audits": [
+        {
+          "algebraic_discrete_residual": 1.7910176344391668e-08,
+          "max_newton": 3,
+          "scaled_gy_condition_samples": [
+            68.04772980138678,
+            67.82274768385128,
+            68.09473349535051
+          ],
+          "scaled_gy_smin": 0.022812892749132046
+        },
+        {
+          "algebraic_discrete_residual": 1.784267619330676e-08,
+          "max_newton": 3,
+          "scaled_gy_condition_samples": [
+            68.04772980138678,
+            67.82590151343516,
+            68.09103716291548
+          ],
+          "scaled_gy_smin": 0.022814039603185152
+        },
+        {
+          "algebraic_discrete_residual": 1.7859935236026053e-08,
+          "max_newton": 3,
+          "scaled_gy_condition_samples": [
+            68.04772980138678,
+            67.82594849273623,
+            68.0911298746834
+          ],
+          "scaled_gy_smin": 0.02281401115554735
+        }
+      ],
+      "algebraic_discrete_residual": 1.7859935236026053e-08,
+      "max_newton": 3,
+      "scaled_gy_condition_samples": [
+        68.04772980138678,
+        67.82594849273623,
+        68.0911298746834
+      ],
+      "scaled_gy_smin": 0.02281401115554735,
+      "local_edf": 34.6783045743351,
+      "local_noise_rms": 0.0020159263574592873,
+      "coefficient_norm": 1.0220774217064577,
+      "grid": 14,
+      "event": 4,
+      "fold": 2,
+      "source": 3,
+      "replica": 0,
+      "hold": -1
+    },
+    {
+      "fallback": false,
+      "reason": "",
+      "gn_steps": 2,
+      "accepted_steps": 2,
+      "objectives": [
+        815.3592924487646,
+        746.1945800109614,
+        746.1945789704371
+      ],
+      "iteration_audits": [
+        {
+          "algebraic_discrete_residual": 1.9988066654727174e-08,
+          "max_newton": 3,
+          "scaled_gy_condition_samples": [
+            68.04772980138678,
+            67.75599871009318,
+            68.19967531687786
+          ],
+          "scaled_gy_smin": 0.022790154051811132
+        },
+        {
+          "algebraic_discrete_residual": 1.8230875793376344e-13,
+          "max_newton": 3,
+          "scaled_gy_condition_samples": [
+            68.04772980138678,
+            67.75244635129685,
+            68.22185016084906
+          ],
+          "scaled_gy_smin": 0.022783381969131017
+        },
+        {
+          "algebraic_discrete_residual": 1.8245198104074875e-13,
+          "max_newton": 3,
+          "scaled_gy_condition_samples": [
+            68.04772980138678,
+            67.75247551676073,
+            68.22194694193263
+          ],
+          "scaled_gy_smin": 0.02278335290153694
+        }
+      ],
+      "algebraic_discrete_residual": 1.8245198104074875e-13,
+      "max_newton": 3,
+      "scaled_gy_condition_samples": [
+        68.04772980138678,
+        67.75247551676073,
+        68.22194694193263
+      ],
+      "scaled_gy_smin": 0.02278335290153694,
+      "local_edf": 33.37970139330194,
+      "local_noise_rms": 0.002604937602412931,
+      "coefficient_norm": 0.894224703773479,
+      "grid": 14,
+      "event": 4,
+      "fold": 2,
+      "source": 3,
+      "replica": 0,
+      "hold": 3
+    },
+    {
+      "fallback": false,
+      "reason": "",
+      "gn_steps": 2,
+      "accepted_steps": 2,
+      "objectives": [
+        1562.7133482252448,
+        1006.0186127715087,
+        1006.0185903123396
+      ],
+      "iteration_audits": [
+        {
+          "algebraic_discrete_residual": 9.609778703909347e-09,
+          "max_newton": 3,
+          "scaled_gy_condition_samples": [
+            67.88215284148714,
+            68.0347006926532,
+            67.53981880854768
+          ],
+          "scaled_gy_smin": 0.022840533167416535
+        },
+        {
+          "algebraic_discrete_residual": 1.0997426475988642e-08,
+          "max_newton": 3,
+          "scaled_gy_condition_samples": [
+            67.88215284148714,
+            68.04787517863814,
+            67.54662871081962
+          ],
+          "scaled_gy_smin": 0.022836474006372974
+        },
+        {
+          "algebraic_discrete_residual": 1.1025134990507932e-08,
+          "max_newton": 3,
+          "scaled_gy_condition_samples": [
+            67.88215284148714,
+            68.04806965411164,
+            67.54668533042708
+          ],
+          "scaled_gy_smin": 0.022836414398408274
+        }
+      ],
+      "algebraic_discrete_residual": 1.1025134990507932e-08,
+      "max_newton": 3,
+      "scaled_gy_condition_samples": [
+        67.88215284148714,
+        68.04806965411164,
+        67.54668533042708
+      ],
+      "scaled_gy_smin": 0.022836414398408274,
+      "local_edf": 34.609753350141034,
+      "local_noise_rms": 0.002014648189149301,
+      "coefficient_norm": 0.7781373824635222,
+      "grid": 14,
+      "event": 28,
+      "fold": 2,
+      "source": 3,
+      "replica": 0,
+      "hold": -1
+    },
+    {
+      "fallback": false,
+      "reason": "",
+      "gn_steps": 2,
+      "accepted_steps": 2,
+      "objectives": [
+        844.2429357482798,
+        740.769207426533,
+        740.7691972518714
+      ],
+      "iteration_audits": [
+        {
+          "algebraic_discrete_residual": 1.8634191865864354e-08,
+          "max_newton": 3,
+          "scaled_gy_condition_samples": [
+            67.88215284148714,
+            67.83802200968238,
+            67.11738972222702
+          ],
+          "scaled_gy_smin": 0.022886093490740705
+        },
+        {
+          "algebraic_discrete_residual": 1.6924561929465608e-08,
+          "max_newton": 3,
+          "scaled_gy_condition_samples": [
+            67.88215284148714,
+            67.84638262426616,
+            67.1132951740725
+          ],
+          "scaled_gy_smin": 0.022886093490740705
+        },
+        {
+          "algebraic_discrete_residual": 1.692428247893063e-08,
+          "max_newton": 3,
+          "scaled_gy_condition_samples": [
+            67.88215284148714,
+            67.84662647835853,
+            67.11399866262312
+          ],
+          "scaled_gy_smin": 0.022886093490740705
+        }
+      ],
+      "algebraic_discrete_residual": 1.692428247893063e-08,
+      "max_newton": 3,
+      "scaled_gy_condition_samples": [
+        67.88215284148714,
+        67.84662647835853,
+        67.11399866262312
+      ],
+      "scaled_gy_smin": 0.022886093490740705,
+      "local_edf": 33.286884776070295,
+      "local_noise_rms": 0.0025983838516466943,
+      "coefficient_norm": 0.8410765960441572,
+      "grid": 14,
+      "event": 28,
+      "fold": 2,
+      "source": 3,
+      "replica": 0,
+      "hold": 3
+    },
+    {
+      "fallback": false,
+      "reason": "",
+      "gn_steps": 2,
+      "accepted_steps": 2,
+      "objectives": [
+        1061.6088080684124,
+        1058.5731327642961,
+        1058.5731315797198
+      ],
+      "iteration_audits": [
+        {
+          "algebraic_discrete_residual": 1.9731131243845915e-08,
+          "max_newton": 3,
+          "scaled_gy_condition_samples": [
+            53.482460574170375,
+            52.876735261271016,
+            53.23844061564965
+          ],
+          "scaled_gy_smin": 0.029048992045447492
+        },
+        {
+          "algebraic_discrete_residual": 2.8722011574666695e-09,
+          "max_newton": 3,
+          "scaled_gy_condition_samples": [
+            53.482460574170375,
+            52.87672291432886,
+            53.23086127307127
+          ],
+          "scaled_gy_smin": 0.029048992045447492
+        },
+        {
+          "algebraic_discrete_residual": 2.8715655110239614e-09,
+          "max_newton": 3,
+          "scaled_gy_condition_samples": [
+            53.482460574170375,
+            52.87672457809027,
+            53.23086229859695
+          ],
+          "scaled_gy_smin": 0.029048992045447492
+        }
+      ],
+      "algebraic_discrete_residual": 2.8715655110239614e-09,
+      "max_newton": 3,
+      "scaled_gy_condition_samples": [
+        53.482460574170375,
+        52.87672457809027,
+        53.23086229859695
+      ],
+      "scaled_gy_smin": 0.029048992045447492,
+      "local_edf": 35.27602617660742,
+      "local_noise_rms": 0.0017960523538825234,
+      "coefficient_norm": 1.1389224702829017,
+      "grid": 14,
+      "event": 6,
+      "fold": 3,
+      "source": 5,
+      "replica": 0,
+      "hold": -1
+    },
+    {
+      "fallback": false,
+      "reason": "",
+      "gn_steps": 3,
+      "accepted_steps": 3,
+      "objectives": [
+        766.0287390167,
+        759.5668885858336,
+        759.5667978025492,
+        759.5667977543346
+      ],
+      "iteration_audits": [
+        {
+          "algebraic_discrete_residual": 4.1006759619877093e-13,
+          "max_newton": 3,
+          "scaled_gy_condition_samples": [
+            53.482460574170375,
+            53.13426432157962,
+            53.73516933930581
+          ],
+          "scaled_gy_smin": 0.028925822812987185
+        },
+        {
+          "algebraic_discrete_residual": 3.5215558767676125e-13,
+          "max_newton": 3,
+          "scaled_gy_condition_samples": [
+            53.482460574170375,
+            53.10671579687373,
+            53.7311936037656
+          ],
+          "scaled_gy_smin": 0.028927685952905843
+        },
+        {
+          "algebraic_discrete_residual": 3.5715831334104386e-13,
+          "max_newton": 3,
+          "scaled_gy_condition_samples": [
+            53.482460574170375,
+            53.10744063036544,
+            53.730440307168124
+          ],
+          "scaled_gy_smin": 0.028928091205503634
+        },
+        {
+          "algebraic_discrete_residual": 3.5710432007285404e-13,
+          "max_newton": 3,
+          "scaled_gy_condition_samples": [
+            53.482460574170375,
+            53.10742177547379,
+            53.73045823501554
+          ],
+          "scaled_gy_smin": 0.02892808125283145
+        }
+      ],
+      "algebraic_discrete_residual": 3.5710432007285404e-13,
+      "max_newton": 3,
+      "scaled_gy_condition_samples": [
+        53.482460574170375,
+        53.10742177547379,
+        53.73045823501554
+      ],
+      "scaled_gy_smin": 0.02892808125283145,
+      "local_edf": 32.8459260867556,
+      "local_noise_rms": 0.002227051183543868,
+      "coefficient_norm": 1.5767816470938292,
+      "grid": 14,
+      "event": 6,
+      "fold": 3,
+      "source": 5,
+      "replica": 0,
+      "hold": 3
+    },
+    {
+      "fallback": false,
+      "reason": "",
+      "gn_steps": 2,
+      "accepted_steps": 2,
+      "objectives": [
+        1065.0996379842372,
+        1058.38803451719,
+        1058.3880325099785
+      ],
+      "iteration_audits": [
+        {
+          "algebraic_discrete_residual": 1.0796639732420232e-13,
+          "max_newton": 3,
+          "scaled_gy_condition_samples": [
+            53.47372614835691,
+            53.235987809397606,
+            52.86035588888121
+          ],
+          "scaled_gy_smin": 0.029052834764493825
+        },
+        {
+          "algebraic_discrete_residual": 1.097541924965223e-13,
+          "max_newton": 3,
+          "scaled_gy_condition_samples": [
+            53.47372614835691,
+            53.24172602651395,
+            52.85061698284275
+          ],
+          "scaled_gy_smin": 0.029052834764493825
+        },
+        {
+          "algebraic_discrete_residual": 1.1213165812540282e-13,
+          "max_newton": 3,
+          "scaled_gy_condition_samples": [
+            53.47372614835691,
+            53.241717364333894,
+            52.850609593240506
+          ],
+          "scaled_gy_smin": 0.029052834764493825
+        }
+      ],
+      "algebraic_discrete_residual": 1.1213165812540282e-13,
+      "max_newton": 3,
+      "scaled_gy_condition_samples": [
+        53.47372614835691,
+        53.241717364333894,
+        52.850609593240506
+      ],
+      "scaled_gy_smin": 0.029052834764493825,
+      "local_edf": 35.27206947832283,
+      "local_noise_rms": 0.0017957074655240346,
+      "coefficient_norm": 1.1975109808237492,
+      "grid": 14,
+      "event": 30,
+      "fold": 3,
+      "source": 5,
+      "replica": 0,
+      "hold": -1
+    },
+    {
+      "fallback": false,
+      "reason": "",
+      "gn_steps": 2,
+      "accepted_steps": 2,
+      "objectives": [
+        772.3262704334077,
+        769.6527740195387,
+        769.652754392865
+      ],
+      "iteration_audits": [
+        {
+          "algebraic_discrete_residual": 3.2783456125565907e-13,
+          "max_newton": 3,
+          "scaled_gy_condition_samples": [
+            53.47372614835691,
+            52.98755982330184,
+            52.711565077340595
+          ],
+          "scaled_gy_smin": 0.029052834764493825
+        },
+        {
+          "algebraic_discrete_residual": 3.5204996605637043e-13,
+          "max_newton": 3,
+          "scaled_gy_condition_samples": [
+            53.47372614835691,
+            52.996612973469745,
+            52.702411265697016
+          ],
+          "scaled_gy_smin": 0.029052834764493825
+        },
+        {
+          "algebraic_discrete_residual": 3.480292768386073e-13,
+          "max_newton": 3,
+          "scaled_gy_condition_samples": [
+            53.47372614835691,
+            52.997101421858304,
+            52.70221947902728
+          ],
+          "scaled_gy_smin": 0.029052834764493825
+        }
+      ],
+      "algebraic_discrete_residual": 3.480292768386073e-13,
+      "max_newton": 3,
+      "scaled_gy_condition_samples": [
+        53.47372614835691,
+        52.997101421858304,
+        52.70221947902728
+      ],
+      "scaled_gy_smin": 0.029052834764493825,
+      "local_edf": 32.83052120293845,
+      "local_noise_rms": 0.0022240578245770657,
+      "coefficient_norm": 1.10063365002409,
+      "grid": 14,
+      "event": 30,
+      "fold": 3,
+      "source": 5,
+      "replica": 0,
+      "hold": 3
+    }
+  ],
+  "loo": [
+    {
+      "event": 0,
+      "hold": 3,
+      "replica": 0,
+      "C04": [
+        9.732497674340602e-06,
+        0.00011955794787546544,
+        7.400417427008944e-05
+      ],
+      "BB_PMU": [
+        9.644435106228881e-06,
+        0.00011938012936666777,
+        7.335705545150894e-05
+      ]
+    },
+    {
+      "event": 24,
+      "hold": 3,
+      "replica": 0,
+      "C04": [
+        2.1773993301386384e-05,
+        0.00011443138858828532,
+        0.00017059460838627873
+      ],
+      "BB_PMU": [
+        2.1863203954132446e-05,
+        0.00011446189161633195,
+        0.00017069163344882345
+      ]
+    },
+    {
+      "event": 2,
+      "hold": 3,
+      "replica": 0,
+      "C04": [
+        1.0484403760309039e-05,
+        0.00010496526297736065,
+        0.00010295088472519521
+      ],
+      "BB_PMU": [
+        1.04918840413901e-05,
+        0.00010489953669386687,
+        0.00010313137310150761
+      ]
+    },
+    {
+      "event": 26,
+      "hold": 3,
+      "replica": 0,
+      "C04": [
+        2.7393154271082522e-05,
+        0.00011218643765616,
+        8.670776836651047e-05
+      ],
+      "BB_PMU": [
+        2.7330048030684906e-05,
+        0.00011205018413686788,
+        8.61755513403646e-05
+      ]
+    },
+    {
+      "event": 4,
+      "hold": 3,
+      "replica": 0,
+      "C04": [
+        8.899540019015269e-06,
+        9.134657500808679e-05,
+        7.891094175551564e-05
+      ],
+      "BB_PMU": [
+        8.948651831796638e-06,
+        9.13592834824345e-05,
+        7.913150776275807e-05
+      ]
+    },
+    {
+      "event": 28,
+      "hold": 3,
+      "replica": 0,
+      "C04": [
+        3.0270302940659466e-05,
+        0.00011475503250247156,
+        8.647050525904237e-05
+      ],
+      "BB_PMU": [
+        3.02529746809703e-05,
+        0.00011471690389339568,
+        8.656060685573596e-05
+      ]
+    },
+    {
+      "event": 6,
+      "hold": 3,
+      "replica": 0,
+      "C04": [
+        3.382749903454835e-05,
+        0.00013295574061800315,
+        0.0001329416548957585
+      ],
+      "BB_PMU": [
+        3.3765038778379785e-05,
+        0.00013289933189038406,
+        0.00013317329432217058
+      ]
+    },
+    {
+      "event": 30,
+      "hold": 3,
+      "replica": 0,
+      "C04": [
+        2.305899672590213e-05,
+        0.00013217633739999443,
+        0.00012511418698685613
+      ],
+      "BB_PMU": [
+        2.2901236692337615e-05,
+        0.00013199681227935185,
+        0.00012505237546079425
+      ]
+    }
+  ]
+}

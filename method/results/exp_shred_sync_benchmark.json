@@ -1,0 +1,269 @@
+{
+  "bptt_grad_err": 3.92661979840571e-06,
+  "grids": {
+    "IEEE_14": {
+      "gru_r4_info": {
+        "best_epoch": 120,
+        "best_val_rmse": 0.002370803454234481
+      },
+      "esn_r4_info": {
+        "best_ridge": 1.0,
+        "val_rmse": 0.002513959303497096
+      },
+      "rows": [
+        {
+          "grid": 14,
+          "cohort": "D_mis",
+          "band": "Mild",
+          "n_events": 16,
+          "BB": 0.002083222601810659,
+          "LSE": 0.006941514885875904,
+          "STGW_Port": 0.002083222601810659,
+          "SHRED_GRU_R4": 0.0024450988505498373,
+          "SHRED_ESN_R4": 0.002338300445367718,
+          "STGW_vs_LSE_pct": -69.98893417271998,
+          "STGW_vs_SHRED_GRU_R4_pct": -14.800066208276286,
+          "STGW_vs_SHRED_ESN_R4_pct": -10.908685582401533
+        },
+        {
+          "grid": 14,
+          "cohort": "D_mis",
+          "band": "Moderate",
+          "n_events": 32,
+          "BB": 0.0025122167686381864,
+          "LSE": 0.007389756090420468,
+          "STGW_Port": 0.002467402110402962,
+          "SHRED_GRU_R4": 0.0032098183534120324,
+          "SHRED_ESN_R4": 0.003468119548261052,
+          "STGW_vs_LSE_pct": -66.61050675811182,
+          "STGW_vs_SHRED_GRU_R4_pct": -23.12954071746406,
+          "STGW_vs_SHRED_ESN_R4_pct": -28.854756127419524
+        },
+        {
+          "grid": 14,
+          "cohort": "D_deep",
+          "band": "Moderate",
+          "n_events": 1,
+          "BB": 0.00484450319661118,
+          "LSE": 0.006950986603932967,
+          "STGW_Port": 0.004778970052065517,
+          "SHRED_GRU_R4": 0.011345673796695937,
+          "SHRED_ESN_R4": 0.010086936164501684,
+          "SHRED_GRU_DeepCV": 0.005625400949531679,
+          "SHRED_ESN_DeepCV": 0.005558706015410989,
+          "STGW_vs_LSE_pct": -31.247600889325433,
+          "STGW_vs_SHRED_GRU_R4_pct": -57.878481809892705,
+          "STGW_vs_SHRED_ESN_R4_pct": -52.622184039551634,
+          "STGW_vs_SHRED_GRU_DeepCV_pct": -15.04658787986709,
+          "STGW_vs_SHRED_ESN_DeepCV_pct": -14.027292704160422
+        },
+        {
+          "grid": 14,
+          "cohort": "D_deep",
+          "band": "Transition",
+          "n_events": 6,
+          "BB": 0.008913864804571016,
+          "LSE": 0.008783695016311436,
+          "STGW_Port": 0.007360189059174096,
+          "SHRED_GRU_R4": 0.019867797489253824,
+          "SHRED_ESN_R4": 0.018247529144958106,
+          "SHRED_GRU_DeepCV": 0.005576302807400652,
+          "SHRED_ESN_DeepCV": 0.0055373885587729245,
+          "STGW_vs_LSE_pct": -16.206231597224985,
+          "STGW_vs_SHRED_GRU_R4_pct": -62.954177164554324,
+          "STGW_vs_SHRED_ESN_R4_pct": -59.66473597216992,
+          "STGW_vs_SHRED_GRU_DeepCV_pct": 31.99048389922332,
+          "STGW_vs_SHRED_ESN_DeepCV_pct": 32.918052996539224
+        },
+        {
+          "grid": 14,
+          "cohort": "D_deep",
+          "band": "Fault",
+          "n_events": 17,
+          "BB": 0.018419579729249555,
+          "LSE": 0.013989725508331167,
+          "STGW_Port": 0.010147891428358582,
+          "SHRED_GRU_R4": 0.04571227952382247,
+          "SHRED_ESN_R4": 0.04155792992133841,
+          "SHRED_GRU_DeepCV": 0.010533012380259827,
+          "SHRED_ESN_DeepCV": 0.01171210684935448,
+          "STGW_vs_LSE_pct": -27.46182602142332,
+          "STGW_vs_SHRED_GRU_R4_pct": -77.80051326674682,
+          "STGW_vs_SHRED_ESN_R4_pct": -75.58133562579586,
+          "STGW_vs_SHRED_GRU_DeepCV_pct": -3.656322977679294,
+          "STGW_vs_SHRED_ESN_DeepCV_pct": -13.355542611721571
+        }
+      ]
+    },
+    "IEEE_39": {
+      "gru_r4_info": {
+        "best_epoch": 125,
+        "best_val_rmse": 0.002040964206871667
+      },
+      "esn_r4_info": {
+        "best_ridge": 1000.0,
+        "val_rmse": 0.0021441088424780635
+      },
+      "rows": [
+        {
+          "grid": 39,
+          "cohort": "D_mis",
+          "band": "Mild",
+          "n_events": 20,
+          "BB": 0.00194566732182819,
+          "LSE": 0.004328863816431825,
+          "STGW_Port": 0.001933502512598822,
+          "SHRED_GRU_R4": 0.002259735725687838,
+          "SHRED_ESN_R4": 0.0022753815662422774,
+          "STGW_vs_LSE_pct": -55.334642192727614,
+          "STGW_vs_SHRED_GRU_R4_pct": -14.436786097618315,
+          "STGW_vs_SHRED_ESN_R4_pct": -15.025130673272447
+        },
+        {
+          "grid": 39,
+          "cohort": "D_mis",
+          "band": "Moderate",
+          "n_events": 28,
+          "BB": 0.00223398747733282,
+          "LSE": 0.004751183011309441,
+          "STGW_Port": 0.0022002613546865616,
+          "SHRED_GRU_R4": 0.0029792485807868074,
+          "SHRED_ESN_R4": 0.003297898745214077,
+          "STGW_vs_LSE_pct": -53.69024199974645,
+          "STGW_vs_SHRED_GRU_R4_pct": -26.14710404240651,
+          "STGW_vs_SHRED_ESN_R4_pct": -33.28293180985047
+        },
+        {
+          "grid": 39,
+          "cohort": "D_deep",
+          "band": "Transition",
+          "n_events": 6,
+          "BB": 0.007848491610106588,
+          "LSE": 0.008222109132538787,
+          "STGW_Port": 0.0070451147576859234,
+          "SHRED_GRU_R4": 0.013835950348617461,
+          "SHRED_ESN_R4": 0.012112202936748924,
+          "SHRED_GRU_DeepCV": 0.005584673436908076,
+          "SHRED_ESN_DeepCV": 0.005703973091573953,
+          "STGW_vs_LSE_pct": -14.314993341488725,
+          "STGW_vs_SHRED_GRU_R4_pct": -49.08109251497931,
+          "STGW_vs_SHRED_ESN_R4_pct": -41.83457134531032,
+          "STGW_vs_SHRED_GRU_DeepCV_pct": 26.15088128745471,
+          "STGW_vs_SHRED_ESN_DeepCV_pct": 23.512412218303382
+        },
+        {
+          "grid": 39,
+          "cohort": "D_deep",
+          "band": "Fault",
+          "n_events": 18,
+          "BB": 0.016097550895721346,
+          "LSE": 0.01533877115828903,
+          "STGW_Port": 0.011837776164261484,
+          "SHRED_GRU_R4": 0.0298701345186401,
+          "SHRED_ESN_R4": 0.02803615758421589,
+          "SHRED_GRU_DeepCV": 0.01410091895832404,
+          "SHRED_ESN_DeepCV": 0.014154813093432984,
+          "STGW_vs_LSE_pct": -22.824481556566013,
+          "STGW_vs_SHRED_GRU_R4_pct": -60.369190313239926,
+          "STGW_vs_SHRED_ESN_R4_pct": -57.77675264984939,
+          "STGW_vs_SHRED_GRU_DeepCV_pct": -16.049612090895536,
+          "STGW_vs_SHRED_ESN_DeepCV_pct": -16.369251320220336
+        }
+      ]
+    },
+    "IEEE_118": {
+      "gru_r4_info": {
+        "best_epoch": 40,
+        "best_val_rmse": 0.0016628771985490258
+      },
+      "esn_r4_info": {
+        "best_ridge": 100.0,
+        "val_rmse": 0.0016451123072555548
+      },
+      "rows": [
+        {
+          "grid": 118,
+          "cohort": "D_mis",
+          "band": "Mild",
+          "n_events": 26,
+          "BB": 0.0012268033004341828,
+          "LSE": 0.004125210267326806,
+          "STGW_Port": 0.0012268033004341828,
+          "SHRED_GRU_R4": 0.001290455120894842,
+          "SHRED_ESN_R4": 0.0012293848775933067,
+          "STGW_vs_LSE_pct": -70.2608298502765,
+          "STGW_vs_SHRED_GRU_R4_pct": -4.932509424777276,
+          "STGW_vs_SHRED_ESN_R4_pct": -0.20998933744635906
+        },
+        {
+          "grid": 118,
+          "cohort": "D_mis",
+          "band": "Moderate",
+          "n_events": 22,
+          "BB": 0.0013771042606520048,
+          "LSE": 0.004154398812309757,
+          "STGW_Port": 0.0012023482708834962,
+          "SHRED_GRU_R4": 0.0016268777406188194,
+          "SHRED_ESN_R4": 0.0015891883608874862,
+          "STGW_vs_LSE_pct": -71.05842926488282,
+          "STGW_vs_SHRED_GRU_R4_pct": -26.09473712350652,
+          "STGW_vs_SHRED_ESN_R4_pct": -24.341991139927444
+        },
+        {
+          "grid": 118,
+          "cohort": "D_deep",
+          "band": "Moderate",
+          "n_events": 2,
+          "BB": 0.002886913006148345,
+          "LSE": 0.004556066061697765,
+          "STGW_Port": 0.0026498480947893983,
+          "SHRED_GRU_R4": 0.005557241979275423,
+          "SHRED_ESN_R4": 0.005419010122988672,
+          "SHRED_GRU_DeepCV": 0.004348786918814553,
+          "SHRED_ESN_DeepCV": 0.004524444238856306,
+          "STGW_vs_LSE_pct": -41.839120440629365,
+          "STGW_vs_SHRED_GRU_R4_pct": -52.31720870403961,
+          "STGW_vs_SHRED_ESN_R4_pct": -51.10088310135941,
+          "STGW_vs_SHRED_GRU_DeepCV_pct": -39.06695949334471,
+          "STGW_vs_SHRED_ESN_DeepCV_pct": -41.43262785664854
+        },
+        {
+          "grid": 118,
+          "cohort": "D_deep",
+          "band": "Transition",
+          "n_events": 3,
+          "BB": 0.002980221549669547,
+          "LSE": 0.004469253561291218,
+          "STGW_Port": 0.002339170239705081,
+          "SHRED_GRU_R4": 0.005165503447190029,
+          "SHRED_ESN_R4": 0.005259774985187046,
+          "SHRED_GRU_DeepCV": 0.004645456984257829,
+          "SHRED_ESN_DeepCV": 0.004981679105737116,
+          "STGW_vs_LSE_pct": -47.66082954064328,
+          "STGW_vs_SHRED_GRU_R4_pct": -54.71554198695654,
+          "STGW_vs_SHRED_ESN_R4_pct": -55.527180415648594,
+          "STGW_vs_SHRED_GRU_DeepCV_pct": -49.64606824189992,
+          "STGW_vs_SHRED_ESN_DeepCV_pct": -53.04454200971733
+        },
+        {
+          "grid": 118,
+          "cohort": "D_deep",
+          "band": "Fault",
+          "n_events": 19,
+          "BB": 0.009573605531894458,
+          "LSE": 0.0074765885815782,
+          "STGW_Port": 0.006897104018636453,
+          "SHRED_GRU_R4": 0.014855876472413845,
+          "SHRED_ESN_R4": 0.014818585700555727,
+          "SHRED_GRU_DeepCV": 0.013285093774207371,
+          "SHRED_ESN_DeepCV": 0.013652816716111536,
+          "STGW_vs_LSE_pct": -7.750654681863289,
+          "STGW_vs_SHRED_GRU_R4_pct": -53.5732271909785,
+          "STGW_vs_SHRED_ESN_R4_pct": -53.45639484085315,
+          "STGW_vs_SHRED_GRU_DeepCV_pct": -48.08388908758038,
+          "STGW_vs_SHRED_ESN_DeepCV_pct": -49.482189924242824
+        }
+      ]
+    }
+  }
+}

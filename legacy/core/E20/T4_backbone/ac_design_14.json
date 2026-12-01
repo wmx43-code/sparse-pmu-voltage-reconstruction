@@ -1,0 +1,23 @@
+{
+  "grid": 14,
+  "pilot": true,
+  "event_indices": [
+    0,
+    24,
+    2,
+    26,
+    4,
+    28,
+    6,
+    30
+  ],
+  "hold_indices": [
+    0
+  ],
+  "noise_replicas": [
+    0
+  ],
+  "selection": "predefined indices only; never outcome-based",
+  "max_gn": 5,
+  "prereg_sha256": "7c35aef0288059261e554aaaa8681a1bc702cfc49c3e1d5b2055c1f014252d33"
+}

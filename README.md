@@ -6,6 +6,29 @@ Code, preregistration protocols, SHA-256 lock files, and audit results for the m
 
 The large simulated event files (30 `*.npz` files, 566 MB raw / 461 MB compressed across 5 modular zip archives) are archived on Zenodo at **[https://doi.org/10.5281/zenodo.24752824](https://doi.org/10.5281/zenodo.24752824)**. Their SHA-256 hashes, with the exact paths where they belong, are listed in [`DATA_MANIFEST.sha256`](DATA_MANIFEST.sha256).
 
+## Lean proofs for the reconstruction model
+
+The model has thirteen machine-checked theorems in Lean 4.19.0 with mathlib v4.19.0. The proof source and a theorem-by-theorem guide are in [formal/VoltageReconstruction.lean](formal/VoltageReconstruction.lean) and [formal/README.md](formal/README.md).
+
+| Result in the revised manuscript | What Lean verifies |
+|---|---|
+| Representation error on hidden buses (Proposition 1) | On fixed scoring rows, least-squares orthogonality splits squared error into the representation floor and the fitting error. For finite probability laws, the latter separates into squared bias and variance, with a coordinate expansion of the covariance trace. A two-row counterexample shows why the floor can change when a new PMU changes which buses are scored. |
+| Precision ordering and placement (Proposition 2 and the interpolation identity) | Adding measurement rows with the basis and regularization fixed decreases the inverse-precision quadratic form. An interpolant that reproduces the chosen basis acts only on the component outside that basis. |
+| Passive-bus current balance | A correction in the kernel of the passive-bus constraint preserves the backbone's KCL residual. Exact balance of the combined estimate therefore requires a balanced backbone. |
+| Residual solver and gate | The scalar modal update minimizes its frozen positive quadratic, the Rayleigh coefficient is invariant to eigenvector sign, the edge operator is invariant under the stated whitening conditions, and closing the gate returns the backbone. |
+
+The proofs use exact real arithmetic with explicit hypotheses. Floating-point solver accuracy and event-level performance are assessed separately by the R8 and R9 evaluations. The archived solver uses a different modal contraction from the Rayleigh coefficient.
+
+To check the proofs from the repository root with Elan installed, run
+
+```sh
+cd formal
+lake update
+lake exe cache get
+lake build
+lake env lean -DwarningAsError=true VoltageReconstruction.lean
+```
+
 ## Blind-test locks cited in the paper
 
 | Test | Method lock | Data lock | Prediction lock |

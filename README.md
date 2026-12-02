@@ -4,7 +4,7 @@ Code, preregistration protocols, SHA-256 lock files, and audit results for the m
 
 > Mingxiang Wang (Zhejiang University of Technology, Hangzhou, China), *"Dynamic Voltage Reconstruction from Sparse Synchrophasors via a Black-Box Port Backbone and a Spatio-Temporal Graph Residual Field,"* submitted to *IEEE Transactions on Power Systems*.
 
-The large simulated event files (`*.npz`, about 0.7 GB in total) are **not** in this repository. They will be archived on Zenodo (DOI to be added). Their SHA-256 hashes, with the paths where they belong, are listed in [`DATA_MANIFEST.sha256`](DATA_MANIFEST.sha256).
+The large simulated event files (30 `*.npz` files, 566 MB raw / 461 MB compressed across 5 modular zip archives) are archived on Zenodo at **[https://doi.org/10.5281/zenodo.24752824](https://doi.org/10.5281/zenodo.24752824)**. Their SHA-256 hashes, with the exact paths where they belong, are listed in [`DATA_MANIFEST.sha256`](DATA_MANIFEST.sha256).
 
 ## Blind-test locks cited in the paper
 
@@ -76,7 +76,7 @@ export OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 MKL_NUM_THREADS=1
 
 ## Reproducing
 
-1. Download the data archive from Zenodo and unpack it at the repository root, so each `*.npz` lands at the path listed in `DATA_MANIFEST.sha256`.
+1. Download all 5 dataset zip archives (`part1_*.zip`–`part5_*.zip`) from Zenodo (<https://doi.org/10.5281/zenodo.24752824>) and unpack them at the repository root, so each `*.npz` lands at the path listed in `DATA_MANIFEST.sha256`.
 2. Check the data: `sha256sum -c DATA_MANIFEST.sha256`
 3. Check the locks: `python verify_locks.py`
 4. Re-score R9 from the locked predictions: `python method/r9_wecc243/posthoc_r9_audit.py`

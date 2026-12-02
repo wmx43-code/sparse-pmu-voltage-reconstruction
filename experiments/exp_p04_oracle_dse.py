@@ -32,7 +32,6 @@ REVIEW_ROOT = E21_ROOT.parent
 EXP_ROOT = REVIEW_ROOT / 'legacy/core'
 E20_ROOT = EXP_ROOT / 'E20'
 
-sys.path.insert(0, 'F:/claude1/tmp/review4/runtime')
 sys.path.insert(0, str(E20_ROOT / 'T5_ibr'))
 
 import kvxopt

@@ -1,0 +1,327 @@
+{
+  "elapsed_sec": 39.52,
+  "diag1_fgate_and_50hz": {
+    "f_gate_results": {
+      "native_4.75e-5": {
+        "Mild": {
+          "bb_rms": 0.000185,
+          "lse_rms": 0.000125,
+          "fgate_rms": 0.000149,
+          "vs_bb_geom_pct": -19.89,
+          "vs_lse_geom_pct": 22.69,
+          "gate_off_rate": 0.042
+        },
+        "Moderate": {
+          "bb_rms": 0.001006,
+          "lse_rms": 0.000672,
+          "fgate_rms": 0.000768,
+          "vs_bb_geom_pct": -35.16,
+          "vs_lse_geom_pct": 16.64,
+          "gate_off_rate": 0.0
+        },
+        "Fault": {
+          "bb_rms": 0.010945,
+          "lse_rms": 0.006664,
+          "fgate_rms": 0.007926,
+          "vs_bb_geom_pct": -43.39,
+          "vs_lse_geom_pct": 2.77,
+          "gate_off_rate": 0.0
+        }
+      },
+      "lbnl_3e-3": {
+        "Mild": {
+          "bb_rms": 0.000248,
+          "lse_rms": 0.0021,
+          "fgate_rms": 0.000248,
+          "vs_bb_geom_pct": 0.0,
+          "vs_lse_geom_pct": -89.65,
+          "gate_off_rate": 1.0
+        },
+        "Moderate": {
+          "bb_rms": 0.001022,
+          "lse_rms": 0.00221,
+          "fgate_rms": 0.001017,
+          "vs_bb_geom_pct": -0.71,
+          "vs_lse_geom_pct": -58.38,
+          "gate_off_rate": 0.958
+        },
+        "Fault": {
+          "bb_rms": 0.010953,
+          "lse_rms": 0.006986,
+          "fgate_rms": 0.007985,
+          "vs_bb_geom_pct": -38.73,
+          "vs_lse_geom_pct": 0.88,
+          "gate_off_rate": 0.0
+        }
+      },
+      "lbnl_1e-2": {
+        "Mild": {
+          "bb_rms": 0.000586,
+          "lse_rms": 0.00699,
+          "fgate_rms": 0.000586,
+          "vs_bb_geom_pct": 0.0,
+          "vs_lse_geom_pct": -93.45,
+          "gate_off_rate": 1.0
+        },
+        "Moderate": {
+          "bb_rms": 0.001145,
+          "lse_rms": 0.007047,
+          "fgate_rms": 0.001145,
+          "vs_bb_geom_pct": 0.0,
+          "vs_lse_geom_pct": -85.39,
+          "gate_off_rate": 1.0
+        },
+        "Fault": {
+          "bb_rms": 0.010982,
+          "lse_rms": 0.009657,
+          "fgate_rms": 0.00908,
+          "vs_bb_geom_pct": -21.29,
+          "vs_lse_geom_pct": -14.72,
+          "gate_off_rate": 0.042
+        }
+      },
+      "gauss_3e-3": {
+        "Mild": {
+          "bb_rms": 0.000208,
+          "lse_rms": 0.002124,
+          "fgate_rms": 0.000208,
+          "vs_bb_geom_pct": 0.07,
+          "vs_lse_geom_pct": -91.29,
+          "gate_off_rate": 0.958
+        },
+        "Moderate": {
+          "bb_rms": 0.001008,
+          "lse_rms": 0.002231,
+          "fgate_rms": 0.000991,
+          "vs_bb_geom_pct": -2.38,
+          "vs_lse_geom_pct": -60.24,
+          "gate_off_rate": 0.625
+        },
+        "Fault": {
+          "bb_rms": 0.010943,
+          "lse_rms": 0.006994,
+          "fgate_rms": 0.007928,
+          "vs_bb_geom_pct": -39.95,
+          "vs_lse_geom_pct": -1.49,
+          "gate_off_rate": 0.0
+        }
+      },
+      "gauss_1e-2": {
+        "Mild": {
+          "bb_rms": 0.000361,
+          "lse_rms": 0.00707,
+          "fgate_rms": 0.000362,
+          "vs_bb_geom_pct": 0.29,
+          "vs_lse_geom_pct": -95.77,
+          "gate_off_rate": 0.958
+        },
+        "Moderate": {
+          "bb_rms": 0.001052,
+          "lse_rms": 0.007127,
+          "fgate_rms": 0.001052,
+          "vs_bb_geom_pct": 0.0,
+          "vs_lse_geom_pct": -86.7,
+          "gate_off_rate": 1.0
+        },
+        "Fault": {
+          "bb_rms": 0.010943,
+          "lse_rms": 0.009721,
+          "fgate_rms": 0.008854,
+          "vs_bb_geom_pct": -23.47,
+          "vs_lse_geom_pct": -17.83,
+          "gate_off_rate": 0.0
+        }
+      }
+    },
+    "true_50hz_resampled_lbnl": {
+      "Mild": {
+        "median_ar1_50hz": 0.277,
+        "bb_rms": 0.000319,
+        "lse_rms": 0.006999,
+        "port_rms": 0.000319,
+        "port_vs_lse_geom_pct": -96.01,
+        "port_vs_bb_geom_pct": 0.0,
+        "gate_off_rate": 1.0
+      },
+      "Moderate": {
+        "median_ar1_50hz": 0.279,
+        "bb_rms": 0.001035,
+        "lse_rms": 0.007056,
+        "port_rms": 0.001035,
+        "port_vs_lse_geom_pct": -86.65,
+        "port_vs_bb_geom_pct": 0.0,
+        "gate_off_rate": 1.0
+      },
+      "Transition": {
+        "median_ar1_50hz": 0.28,
+        "bb_rms": 0.003136,
+        "lse_rms": 0.007298,
+        "port_rms": 0.002945,
+        "port_vs_lse_geom_pct": -63.68,
+        "port_vs_bb_geom_pct": -5.22,
+        "gate_off_rate": 0.375
+      },
+      "Fault": {
+        "median_ar1_50hz": 0.28,
+        "bb_rms": 0.010952,
+        "lse_rms": 0.009662,
+        "port_rms": 0.00873,
+        "port_vs_lse_geom_pct": -19.93,
+        "port_vs_bb_geom_pct": -25.9,
+        "gate_off_rate": 0.0
+      }
+    }
+  },
+  "diag2_bus2617": {
+    "bus_2617_degree": 5,
+    "nearest_5_pmus_hops": [
+      [
+        1,
+        2610
+      ],
+      [
+        2,
+        2612
+      ],
+      [
+        4,
+        2638
+      ],
+      [
+        5,
+        1301
+      ],
+      [
+        6,
+        2411
+      ]
+    ],
+    "true_dv_2617_f10_f11_f12": [
+      -0.3728,
+      -0.374,
+      -0.0352
+    ],
+    "bb_dv_2617_f10_f11_f12": [
+      -0.385,
+      -0.3596,
+      -0.3354
+    ],
+    "port_dv_2617_f10_f11_f12": [
+      -0.3804,
+      -0.3552,
+      -0.3432
+    ],
+    "lse_dv_2617_f10_f11_f12": [
+      -0.1615,
+      -0.1687,
+      -0.0381
+    ],
+    "max_pmu_jump_f10_to_11": 0.0191,
+    "max_pmu_jump_f11_to_12": 0.1629,
+    "tau_g": 0.055,
+    "eb_gate_info": {
+      "gated_off": false,
+      "rho_v": 1.0744198962894145,
+      "rho_a": 8.746363406989383,
+      "rho_mis": 1.3119545110484074,
+      "lam_eff": 0.26677754224901323,
+      "fallback": false
+    },
+    "ablations": {
+      "BB_only": {
+        "ev_rms": 0.02223,
+        "fr12_rms": 0.05586,
+        "err_at_2617_f12": -0.3002,
+        "max_err_f12": 0.3002,
+        "worst_bus_f12": 2617
+      },
+      "LSE_Graph": {
+        "ev_rms": 0.01237,
+        "fr12_rms": 0.00762,
+        "err_at_2617_f12": -0.003,
+        "max_err_f12": 0.0231,
+        "worst_bus_f12": 3701
+      },
+      "Proposed_Port": {
+        "ev_rms": 0.01989,
+        "fr12_rms": 0.05288,
+        "err_at_2617_f12": -0.308,
+        "max_err_f12": 0.308,
+        "worst_bus_f12": 2617
+      },
+      "Proposed_NoTime": {
+        "ev_rms": 0.0187,
+        "fr12_rms": 0.04825,
+        "err_at_2617_f12": -0.2939,
+        "max_err_f12": 0.2939,
+        "worst_bus_f12": 2617
+      },
+      "Proposed_FullSoftKCL": {
+        "ev_rms": 0.01993,
+        "fr12_rms": 0.05292,
+        "err_at_2617_f12": -0.307,
+        "max_err_f12": 0.307,
+        "worst_bus_f12": 2617
+      },
+      "Proposed_ZeroBB_U0Anchor": {
+        "ev_rms": 0.01972,
+        "fr12_rms": 0.00738,
+        "err_at_2617_f12": 0.0381,
+        "max_err_f12": 0.0381,
+        "worst_bus_f12": 2617
+      }
+    }
+  },
+  "diag3_ibr30_bus37": {
+    "has_voltage_trip_relay_model": false,
+    "diagnosis": "NOT a physical protection trip (no relay modeled; REGCV1.u remains 1.0 throughout). Definitively post-fault GFM inner-loop current-windup instability (|I| reaches 5-25 pu vs imax=1.5) causing the phasor-domain Newton-Raphson solver to jump onto the trivial V37=0 algebraic branch across all tested timesteps (0.02, 0.005, 0.002 s).",
+    "event_replayed": {
+      "idx": 0,
+      "op": 0,
+      "src": 2,
+      "g": 0.3,
+      "b": -0.78
+    },
+    "timestep_refinement": {
+      "0.02": {
+        "converged": false,
+        "regcv1_u_end": [
+          1.0
+        ],
+        "min_abs_v37": 1.4747079358171947e-19,
+        "max_I_pu": 19.167,
+        "t_first_zero": 3.2928,
+        "v37_before_zero": 1.1207,
+        "i_before_zero_pu": 5.095,
+        "v37_at_zero": 1.4747079358171947e-19,
+        "i_at_zero_pu": 19.167
+      },
+      "0.005": {
+        "converged": true,
+        "regcv1_u_end": [
+          1.0
+        ],
+        "min_abs_v37": 4.094088695059671e-18,
+        "max_I_pu": 12.095,
+        "t_first_zero": 3.1477,
+        "v37_before_zero": 0.9646,
+        "i_before_zero_pu": 8.493,
+        "v37_at_zero": 8.516305927946792e-11,
+        "i_at_zero_pu": 12.095
+      },
+      "0.002": {
+        "converged": true,
+        "regcv1_u_end": [
+          1.0
+        ],
+        "min_abs_v37": 7.457436555432225e-17,
+        "max_I_pu": 76.779,
+        "t_first_zero": 2.8859,
+        "v37_before_zero": 1.8155,
+        "i_before_zero_pu": 25.024,
+        "v37_at_zero": -7.457436555432225e-17,
+        "i_at_zero_pu": 76.779
+      }
+    }
+  }
+}

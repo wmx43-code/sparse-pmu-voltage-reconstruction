@@ -14,11 +14,9 @@ import numpy as np
 for _k in ('OPENBLAS_NUM_THREADS', 'OMP_NUM_THREADS', 'MKL_NUM_THREADS'):
     os.environ.setdefault(_k, '1')
 
-sys.path.insert(0, 'F:/claude1/tmp/review4/runtime')
 import matplotlib
 matplotlib.use('Agg')
 import matplotlib.pyplot as plt
-from mpl_toolkits.axes_grid1.inset_locator import inset_axes
 
 EXP_DIR = Path(__file__).resolve().parent
 OUT_DIR = EXP_DIR.parent / 'figures'
@@ -124,11 +122,11 @@ def main():
     ax.set_xlabel('Per-Bus Hidden RMSE (×10⁻³ pu)')
     ax.set_ylabel('Empirical CDF (193 Buses)')
     ax.grid(True, ls=':', alpha=0.45)
-    ax.legend(loc='center right', bbox_to_anchor=(0.99, 0.72), frameon=True,
+    ax.legend(loc='center right', bbox_to_anchor=(0.99, 0.78), frameon=True,
               framealpha=0.94, handlelength=1.5, borderpad=0.25)
 
-    # Inset: Per-bus Voltage Nadir MAE (×10⁻³ pu)
-    ax_in = inset_axes(ax, width='44%', height='40%', loc='lower right', borderpad=1.0)
+    # Inset: Per-bus Voltage Nadir MAE (×10⁻³ pu) — lifted cleanly above main x-axis ticks
+    ax_in = ax.inset_axes([0.52, 0.14, 0.45, 0.37])
     nad = p12['r9_fault_nadir_posthoc']
     nm = ['BB', 'LSE', 'GRU', 'Prop']
     nv = [nad[k]['per_bus_nadir_mae_pu'] * 1e3 for k in ('bb', 'lse', 'gru', 'port')]

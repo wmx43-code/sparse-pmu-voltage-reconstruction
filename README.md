@@ -1,8 +1,8 @@
-# Dynamic Voltage Reconstruction from Sparse PMUs — Code and Blind-Test Locks
+# Dynamic Voltage Reconstruction from Sparse Synchrophasors — Code and Blind-Test Locks
 
 Code, preregistration protocols, SHA-256 lock files, and audit results for the manuscript
 
-> *Dynamic Voltage Reconstruction from Sparse PMUs via a Black-Box Port Backbone and a Spatio-Temporal Graph Residual Field with Preregistered Blind Validation* (submitted to IEEE Transactions on Power Systems).
+> Mingxiang Wang (Zhejiang University of Technology, Hangzhou, China), *"Dynamic Voltage Reconstruction from Sparse Synchrophasors via a Black-Box Port Backbone and a Spatio-Temporal Graph Residual Field,"* submitted to *IEEE Transactions on Power Systems*.
 
 The large simulated event files (`*.npz`, about 0.7 GB in total) are **not** in this repository. They will be archived on Zenodo (DOI to be added). Their SHA-256 hashes, with the paths where they belong, are listed in [`DATA_MANIFEST.sha256`](DATA_MANIFEST.sha256).
 
@@ -57,7 +57,7 @@ All other locked files, lock JSONs, protocols and result files are unchanged. Th
 | `method/r8_prereg_v3/`, `method/r8_prereg_v3.1/` | R8 preregistration, method locks and evaluation template |
 | `method/r8_blind_run/` | R8 one-shot blind run: `step1` (train and freeze SHRED), `step2` (generate blind data), `step3` (one-shot evaluation), `posthoc_r8_audit.py`; blind data go in `data/` |
 | `method/r9_wecc243/` | R9 WECC-243 blind run: `cases/` (NREL/PNNL WECC 240-bus model files), `prereg/`, `build_lbnl_noise_bank.py`, `step1`–`step4`, `posthoc_r9_audit.py`, `real_pmu_noise/`; data go in `dev_data/` and `blind_data/` |
-| `experiments/` | Exploratory experiments for the TPWRS version: noise sweep (`exp_p03`), linearized true-parameter KF-UI comparison (`exp_p04`), post-hoc nadir metrics and timing (`exp_p12_p13`), figure scripts and result JSONs |
+| `experiments/` | Exploratory and diagnostic experiments for the TPWRS submission: noise sweep (`exp_p03`), linearized true-parameter KF-UI comparison (`exp_p04`), post-hoc nadir metrics and timing (`exp_p12_p13`), reviewer-defense diagnostics (`diag_reviewer_defenses.py` / `reviewer_defenses_diag.json`: exact $F$-ratio online $\hat{\sigma}_V$ gate, true-50 Hz resampled LBNL noise, WECC Bus 2617 clearing-edge decomposition, and ANDES IBR30 Bus 37 `REGCV1` timestep audit), figure scripts (`plot_fig1_fig2_fig4.py`, `plot_fig3_noise_oracle_cdf.py`), and result JSONs |
 | `legacy/core/` | Earlier modules (numbered `E1`–`E20`, `cross_grid`) that the black-box backbone (`E20/T4_backbone`, `E20/T6_pal`) and the R8 data and evaluation pipeline import. Development data go in `E14_dev/R4_dev/`, `E15/D_mis_dev/`, `E20/D_deep_dev/` and `E18/R6/` |
 | `legacy/aux_*/` | Small helper modules from the same earlier work, imported by `legacy/core` |
 | `locked_originals/` | Frozen versions of the three path-edited locked files |
@@ -80,7 +80,7 @@ export OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 MKL_NUM_THREADS=1
 2. Check the data: `sha256sum -c DATA_MANIFEST.sha256`
 3. Check the locks: `python verify_locks.py`
 4. Re-score R9 from the locked predictions: `python method/r9_wecc243/posthoc_r9_audit.py`
-5. Run the exploratory experiments, for example `python experiments/exp_p03_noise_sweep.py`
+5. Run the exploratory and diagnostic experiments, for example `python experiments/exp_p03_noise_sweep.py` or `python experiments/diag_reviewer_defenses.py`
 
 Known limitations:
 

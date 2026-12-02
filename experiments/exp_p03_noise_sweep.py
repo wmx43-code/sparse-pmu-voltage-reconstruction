@@ -33,7 +33,6 @@ R9_ROOT = (Path(__file__).resolve().parent.parent / 'method' / 'r9_wecc243')
 E21_ROOT = R9_ROOT.parent
 sys.path.insert(0, str(R9_ROOT))
 sys.path.insert(0, str(E21_ROOT))
-sys.path.insert(0, 'F:/claude1/tmp/review4/runtime')
 
 import r9_wecc240_common as rc
 import e21_wave3d as w3d

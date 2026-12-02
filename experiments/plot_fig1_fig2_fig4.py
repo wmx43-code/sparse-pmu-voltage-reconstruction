@@ -21,7 +21,6 @@ R9_ROOT = (Path(__file__).resolve().parent.parent / 'method' / 'r9_wecc243')
 E21_ROOT = R9_ROOT.parent
 sys.path.insert(0, str(R9_ROOT))
 sys.path.insert(0, str(E21_ROOT))
-sys.path.insert(0, 'F:/claude1/tmp/review4/runtime')
 
 import matplotlib
 matplotlib.use('Agg')
@@ -72,7 +71,7 @@ def draw_fig1_framework():
                            facecolor=fc, edgecolor=ec, linewidth=1.15)
         ax.add_patch(p)
         ax.text(x + w / 2, y + h * 0.74, title, ha='center', va='center',
-                fontsize=7.6, fontweight='bold', color=title_c)
+                fontsize=7.0, fontweight='bold', color=title_c)
         ax.text(x + w / 2, y + h * 0.30, body, ha='center', va='center',
                 fontsize=6.8, color=body_c, linespacing=1.28)
 
@@ -106,13 +105,13 @@ def draw_fig1_framework():
     box(44.2, 3.6, 16.8, 12.0, 'Black-Box Backbone',
         '36-coeff reduced-order\nlinear replay U_phys\n(No hidden-bus truth)',
         '#FFFFFF', C_ORANGE, '#8A5A00')
-    box(64.0, 19.2, 19.2, 12.0, 'EB Gate & Anchor Switch',
+    box(63.8, 19.2, 18.4, 12.0, 'EB Gate & Anchor Switch',
         'Whitened radial χ² test:\nMild → gate off (X = 0)\nExtreme dip → U₀ anchor',
         '#FFF7E6', C_VERM, '#8C3B00')
-    box(64.0, 3.6, 19.2, 12.0, 'Graph Residual Field',
+    box(63.8, 3.6, 18.4, 12.0, 'Graph Residual Field',
         'KCL harmonic manifold +\njump-preserving time op\n(Single eigendecomp.)',
         '#E6F7F1', C_GREEN, '#0E5C45')
-    box(86.6, 11.2, 17.2, 12.8, 'Full-Grid Voltage',
+    box(86.8, 11.2, 17.0, 12.8, 'Full-Grid Voltage',
         'Reconstructed V(i, t)\nfor all N buses\n(5.7–21 ms/event)',
         '#009E73', '#005A40', '#FFFFFF', '#FFFFFF')
 
@@ -120,13 +119,13 @@ def draw_fig1_framework():
     arrow(38.8, 25.2, 44.0, 25.2, '#333333')
     arrow(38.8, 9.6, 44.0, 9.6, '#333333')
     arrow(52.6, 19.0, 52.6, 15.8, '#333333')
-    arrow(61.2, 25.2, 63.8, 25.2, '#333333')
-    arrow(61.2, 11.8, 63.8, 21.5, '#333333')
-    arrow(73.6, 19.0, 73.6, 15.8, C_VERM)
-    arrow(83.4, 9.6, 86.4, 15.5, C_GREEN)
-    arrow(83.4, 25.2, 86.4, 19.5, C_VERM)
-    ax.text(85.2, 23.6, 'off', fontsize=6.8, fontweight='bold', color=C_VERM, ha='center')
-    ax.text(85.2, 11.1, 'on', fontsize=6.8, fontweight='bold', color=C_GREEN, ha='center')
+    arrow(61.2, 25.2, 63.6, 25.2, '#333333')
+    arrow(61.2, 11.8, 63.6, 21.5, '#333333')
+    arrow(73.0, 19.0, 73.0, 15.8, C_VERM)
+    arrow(82.4, 9.6, 86.4, 15.2, C_GREEN)
+    arrow(82.4, 25.2, 86.4, 19.8, C_VERM)
+    ax.text(84.6, 24.4, 'off', fontsize=6.6, fontweight='bold', color=C_VERM, ha='center')
+    ax.text(84.6, 10.4, 'on', fontsize=6.6, fontweight='bold', color=C_GREEN, ha='center')
 
     out = OUT_DIR / 'fig1_framework.png'
     fig.savefig(out)
